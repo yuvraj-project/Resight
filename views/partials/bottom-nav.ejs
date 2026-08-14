@@ -9,7 +9,7 @@
             <span class="material-symbols-outlined mb-1 <%= currentPage === 'shop' ? 'filled' : '' %>" <%= currentPage === 'shop' ? 'style="font-variation-settings: \'FILL\' 1;"' : '' %>>reorder</span>
             <span class="font-label-sm text-label-sm text-[10px]">Shop</span>
         </a>
-        <a href="/book" class="flex flex-col items-center justify-center p-2 rounded-lg transition-colors duration-300 <%= currentPage === 'book' ? 'text-primary dark:text-primary-fixed font-bold scale-110 bg-surface-container-high/50' : 'text-on-surface-variant dark:text-outline-variant active:bg-surface-container' %>">
+        <a href="/book#schedule-visit" class="flex flex-col items-center justify-center p-2 rounded-lg transition-colors duration-300 <%= currentPage === 'book' ? 'text-primary dark:text-primary-fixed font-bold scale-110 bg-surface-container-high/50' : 'text-on-surface-variant dark:text-outline-variant active:bg-surface-container' %>">
             <span class="material-symbols-outlined mb-1 <%= currentPage === 'book' ? 'filled' : '' %>" <%= currentPage === 'book' ? 'style="font-variation-settings: \'FILL\' 1;"' : '' %>>calendar_today</span>
             <span class="font-label-sm text-label-sm text-[10px]">Book</span>
         </a>
@@ -17,9 +17,9 @@
             <span class="material-symbols-outlined mb-1 <%= currentPage === 'visit' ? 'filled' : '' %>" <%= currentPage === 'visit' ? 'style="font-variation-settings: \'FILL\' 1;"' : '' %>>location_on</span>
             <span class="font-label-sm text-label-sm text-[10px]">Visit</span>
         </a>
-        <a href="https://wa.me/91<%= typeof whatsappNumber !== 'undefined' ? whatsappNumber : '7070781424' %>?text=Hi%20Resight!" target="_blank" class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container rounded-lg p-2 transition-colors duration-300">
-            <span class="material-symbols-outlined mb-1">chat</span>
-            <span class="font-label-sm text-label-sm text-[10px]">Chat</span>
+        <a href="/about" class="flex flex-col items-center justify-center p-2 rounded-lg transition-colors duration-300 <%= currentPage === 'about' ? 'text-primary dark:text-primary-fixed font-bold scale-110' : 'text-on-surface-variant dark:text-outline-variant active:bg-surface-container' %>">
+            <span class="material-symbols-outlined mb-1 <%= currentPage === 'about' ? 'filled' : '' %>" <%= currentPage === 'about' ? 'style="font-variation-settings: \'FILL\' 1;"' : '' %>>info</span>
+            <span class="font-label-sm text-label-sm text-[10px]">About</span>
         </a>
     </div>
 </nav>
