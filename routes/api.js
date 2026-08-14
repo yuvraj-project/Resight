@@ -12,7 +12,7 @@ router.post('/bookings', async (req, res) => {
 
   try {
     // 1. Store booking in database
-    db.addBooking({ name, phone, date, time });
+    await db.addBooking({ name, phone, date, time });
 
     // 2. Send Email Notification (Awaited to verify delivery)
     await mailer.sendBookingNotification({ name, phone, date, time });
@@ -33,7 +33,7 @@ router.post('/bookings', async (req, res) => {
   }
 });
 
-router.post('/enquiries', (req, res) => {
+router.post('/enquiries', async (req, res) => {
   const { name, contact, phone, email, message } = req.body;
   const contactInfo = contact || [phone, email].filter(Boolean).join(' | ');
 
@@ -43,7 +43,7 @@ router.post('/enquiries', (req, res) => {
 
   try {
     const payload = { name, contact: contactInfo, phone, email, message };
-    db.addEnquiry(payload);
+    await db.addEnquiry(payload);
     
     // Fire notifications in parallel
     Promise.allSettled([

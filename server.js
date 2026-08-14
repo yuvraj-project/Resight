@@ -63,25 +63,32 @@ const HOST = '0.0.0.0';
 
 const mailer = require('./lib/mailer');
 
-const server = app.listen(PORT, HOST, () => {
-  console.log(`\n🚀 Resight server is running!\n`);
-  console.log(`  Local:            http://localhost:${PORT}`);
-  const localIps = getLocalIpAddresses();
-  localIps.forEach(ip => {
-    console.log(`  On Your Network:  http://${ip}:${PORT}`);
+// Only start the HTTP server when running locally (not on Vercel)
+if (!process.env.VERCEL) {
+  const server = app.listen(PORT, HOST, () => {
+    console.log(`\n🚀 Resight server is running!\n`);
+    console.log(`  Local:            http://localhost:${PORT}`);
+    const localIps = getLocalIpAddresses();
+    localIps.forEach(ip => {
+      console.log(`  On Your Network:  http://${ip}:${PORT}`);
+    });
+    console.log(`\n📱 Open the 'On Your Network' link on your phone or any device connected to the same Wi-Fi.\n`);
+
+    // Verify SMTP Transporter Configuration
+    mailer.verifyTransporter();
   });
-  console.log(`\n📱 Open the 'On Your Network' link on your phone or any device connected to the same Wi-Fi.\n`);
 
-  // Verify SMTP Transporter Configuration
-  mailer.verifyTransporter();
-});
+  server.on('error', (err) => {
+    if (err.code === 'EADDRINUSE') {
+      console.error(`\n⚠️ Port ${PORT} is already in use by another process.`);
+      console.error(`To free port ${PORT} on Windows PowerShell, run:`);
+      console.error(`Stop-Process -Id (Get-NetTCPConnection -LocalPort ${PORT}).OwningProcess -Force\n`);
+    } else {
+      console.error(err);
+    }
+  });
+}
 
-server.on('error', (err) => {
-  if (err.code === 'EADDRINUSE') {
-    console.error(`\n⚠️ Port ${PORT} is already in use by another process.`);
-    console.error(`To free port ${PORT} on Windows PowerShell, run:`);
-    console.error(`Stop-Process -Id (Get-NetTCPConnection -LocalPort ${PORT}).OwningProcess -Force\n`);
-  } else {
-    console.error(err);
-  }
-});
+// Export for Vercel serverless function
+module.exports = app;
+

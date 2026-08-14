@@ -49,10 +49,10 @@ router.get('/visit', (req, res) => {
   res.render('visit', { currentPage: 'visit' });
 });
 
-router.get('/admin', (req, res) => {
+router.get('/admin', async (req, res) => {
   if (req.session.isAdmin) {
-    const bookings = db.getBookings();
-    const enquiries = db.getEnquiries();
+    const bookings = await db.getBookings();
+    const enquiries = await db.getEnquiries();
     res.render('admin', { currentPage: 'admin', isAdmin: true, bookings, enquiries, error: null });
   } else {
     res.render('admin', { currentPage: 'admin', isAdmin: false, error: null });
