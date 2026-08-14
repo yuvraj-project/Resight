@@ -1,0 +1,57 @@
+<!-- Desktop Navigation -->
+<nav
+    class="hidden md:flex bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md fixed top-0 w-full z-50 justify-between items-center px-8 py-3 max-w-container-max mx-auto border-b border-outline-variant/30 left-0 right-0 h-[80px]">
+    <div class="flex items-center gap-4">
+        <a href="/" class="flex items-center py-1" aria-label="Resight Eyecare & Eyewear Home">
+            <img alt="Resight Logo" class="h-16 lg:h-20 max-h-[72px] w-auto object-contain transition-all" src="/images/resight-logo.png" onerror="this.style.display='none'">
+        </a>
+    </div>
+
+    <div class="flex items-center gap-8">
+        <ul class="flex items-center gap-8 font-button text-button uppercase tracking-widest">
+            <li>
+                <a href="/"
+                    class="block transition-colors hover:opacity-80 <%= currentPage === 'home' ? 'text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 scale-95 transition-transform duration-200' : 'text-on-surface-variant dark:text-outline-variant hover:text-primary' %>">Home</a>
+            </li>
+            <li>
+                <a href="/shop"
+                    class="block transition-colors hover:opacity-80 <%= currentPage === 'shop' ? 'text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 scale-95 transition-transform duration-200' : 'text-on-surface-variant dark:text-outline-variant hover:text-primary' %>">Shop</a>
+            </li>
+            <li>
+                <a href="/book"
+                    class="block transition-colors hover:opacity-80 <%= currentPage === 'book' ? 'text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 scale-95 transition-transform duration-200' : 'text-on-surface-variant dark:text-outline-variant hover:text-primary' %>">Eye
+                    Check-Up</a>
+            </li>
+            <li>
+                <a href="/about"
+                    class="block transition-colors hover:opacity-80 <%= currentPage === 'about' ? 'text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 scale-95 transition-transform duration-200' : 'text-on-surface-variant dark:text-outline-variant hover:text-primary' %>">About</a>
+            </li>
+            <li>
+                <a href="/visit"
+                    class="block transition-colors hover:opacity-80 <%= currentPage === 'visit' ? 'text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 scale-95 transition-transform duration-200' : 'text-on-surface-variant dark:text-outline-variant hover:text-primary' %>">Visit
+                    Us</a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="flex items-center gap-4">
+        <a href="/book"
+            class="bg-primary text-on-primary font-button text-button uppercase tracking-widest px-8 py-4 rounded hover:opacity-90 transition-opacity whitespace-nowrap">
+            Book Free Eye Check-Up
+        </a>
+    </div>
+</nav>
+
+<!-- Mobile Header -->
+<header
+    class="md:hidden fixed top-0 w-full z-40 bg-surface/90 backdrop-blur-md py-3 px-5 flex justify-between items-center border-b border-outline-variant/20 h-[64px]">
+    <div class="flex items-center gap-3">
+        <a href="/" class="flex items-center" aria-label="Resight Eyecare & Eyewear Home">
+            <img alt="Resight Logo" class="h-12 max-h-[52px] w-auto object-contain" src="/images/resight-logo.png" onerror="this.style.display='none'">
+        </a>
+    </div>
+    <a href="https://wa.me/91<%= typeof whatsappNumber !== 'undefined' ? whatsappNumber : '7070781424' %>"
+        target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="text-primary p-2 flex items-center justify-center">
+        <span class="material-symbols-outlined text-[24px]">chat</span>
+    </a>
+</header>

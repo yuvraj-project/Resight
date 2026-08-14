@@ -1,0 +1,25 @@
+<!-- Bottom Navigation Bar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 bg-surface dark:bg-surface-dim shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-outline-variant/20 pb-safe">
+    <div class="flex justify-around items-center px-4 py-3">
+        <a href="/" class="flex flex-col items-center justify-center p-2 rounded-lg transition-colors duration-300 <%= currentPage === 'home' ? 'text-primary dark:text-primary-fixed font-bold scale-110' : 'text-on-surface-variant dark:text-outline-variant active:bg-surface-container' %>">
+            <span class="material-symbols-outlined mb-1 <%= currentPage === 'home' ? 'filled' : '' %>" <%= currentPage === 'home' ? 'style="font-variation-settings: \'FILL\' 1;"' : '' %>>home</span>
+            <span class="font-label-sm text-label-sm text-[10px]">Home</span>
+        </a>
+        <a href="/shop" class="flex flex-col items-center justify-center p-2 rounded-lg transition-colors duration-300 <%= currentPage === 'shop' ? 'text-primary dark:text-primary-fixed font-bold scale-110' : 'text-on-surface-variant dark:text-outline-variant active:bg-surface-container' %>">
+            <span class="material-symbols-outlined mb-1 <%= currentPage === 'shop' ? 'filled' : '' %>" <%= currentPage === 'shop' ? 'style="font-variation-settings: \'FILL\' 1;"' : '' %>>reorder</span>
+            <span class="font-label-sm text-label-sm text-[10px]">Shop</span>
+        </a>
+        <a href="/book" class="flex flex-col items-center justify-center p-2 rounded-lg transition-colors duration-300 <%= currentPage === 'book' ? 'text-primary dark:text-primary-fixed font-bold scale-110 bg-surface-container-high/50' : 'text-on-surface-variant dark:text-outline-variant active:bg-surface-container' %>">
+            <span class="material-symbols-outlined mb-1 <%= currentPage === 'book' ? 'filled' : '' %>" <%= currentPage === 'book' ? 'style="font-variation-settings: \'FILL\' 1;"' : '' %>>calendar_today</span>
+            <span class="font-label-sm text-label-sm text-[10px]">Book</span>
+        </a>
+        <a href="/visit" class="flex flex-col items-center justify-center p-2 rounded-lg transition-colors duration-300 <%= currentPage === 'visit' ? 'text-primary dark:text-primary-fixed font-bold scale-110' : 'text-on-surface-variant dark:text-outline-variant active:bg-surface-container' %>">
+            <span class="material-symbols-outlined mb-1 <%= currentPage === 'visit' ? 'filled' : '' %>" <%= currentPage === 'visit' ? 'style="font-variation-settings: \'FILL\' 1;"' : '' %>>location_on</span>
+            <span class="font-label-sm text-label-sm text-[10px]">Visit</span>
+        </a>
+        <a href="https://wa.me/91<%= typeof whatsappNumber !== 'undefined' ? whatsappNumber : '7070781424' %>?text=Hi%20Resight!" target="_blank" class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container rounded-lg p-2 transition-colors duration-300">
+            <span class="material-symbols-outlined mb-1">chat</span>
+            <span class="font-label-sm text-label-sm text-[10px]">Chat</span>
+        </a>
+    </div>
+</nav>

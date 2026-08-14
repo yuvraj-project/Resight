@@ -1,0 +1,184 @@
+<%- include('partials/head', { title: product.name + ' - Resight Eyecare & Eyewear', currentPage: 'shop' }) %>
+
+<body class="bg-surface text-on-surface font-body-md antialiased pb-safe-cta min-h-screen flex flex-col pt-[88px] md:pt-[104px]">
+
+<%- include('partials/header', { currentPage: 'shop' }) %>
+
+<main class="flex-grow max-w-container-max mx-auto w-full px-5 md:px-[80px] pb-section-gap-mobile md:pb-section-gap-desktop">
+    <!-- Breadcrumb & Back -->
+    <div class="py-6 flex items-center justify-between">
+        <a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="/shop">
+            <span class="material-symbols-outlined text-sm">arrow_back</span>
+            <span>Back to Shop</span>
+        </a>
+        <div class="hidden md:flex gap-2 text-on-surface-variant font-label-sm text-label-sm">
+            <a href="/" class="hover:text-primary">Home</a>
+            <span>/</span>
+            <a href="/shop" class="hover:text-primary">Shop</a>
+            <span>/</span>
+            <span class="capitalize"><%= product.category %></span>
+            <span>/</span>
+            <span class="text-primary font-bold"><%= product.name %></span>
+        </div>
+    </div>
+
+    <!-- Product Detail Layout (Grid) -->
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter md:gap-stack-lg mb-section-gap-mobile md:mb-section-gap-desktop">
+        <!-- Left: Image Gallery (Editorial Asymmetry) -->
+        <div class="md:col-span-7 flex flex-col gap-4">
+            <!-- Main Image -->
+            <div class="bg-surface-container-low rounded-lg overflow-hidden aspect-[4/3] md:aspect-auto md:h-[600px] w-full relative group cursor-crosshair">
+                <img class="object-cover w-full h-full hover:scale-105 transition-transform duration-700 ease-out mix-blend-multiply" alt="<%= product.name %>" src="<%= product.images[0] %>"/>
+                <!-- Badge -->
+                <% if (product.badge) { %>
+                <div class="absolute top-4 left-4 flex flex-col gap-2 z-10">
+                    <span class="bg-surface-white/90 backdrop-blur-sm text-primary font-eyebrow text-eyebrow px-3 py-1 rounded shadow-sm uppercase tracking-widest border border-outline-variant/20"><%= product.badge %></span>
+                </div>
+                <% } %>
+            </div>
+
+            <!-- Thumbnails (Grid) -->
+            <% if (product.images && product.images.length > 1) { %>
+            <div class="grid grid-cols-2 md:grid-cols-2 gap-4">
+                <% for (let i = 1; i < product.images.length; i++) { %>
+                <div class="bg-surface-container-low rounded-lg overflow-hidden aspect-square">
+                    <img class="object-cover w-full h-full opacity-90 hover:opacity-100 transition-opacity cursor-pointer mix-blend-multiply" alt="<%= product.name %> thumbnail <%= i %>" src="<%= product.images[i] %>"/>
+                </div>
+                <% } %>
+            </div>
+            <% } %>
+        </div>
+
+        <!-- Right: Product Info & Actions -->
+        <div class="md:col-span-5 flex flex-col md:pl-8">
+            <div class="mb-8 sticky top-[120px]">
+                <!-- Category & Title -->
+                <div class="mb-2">
+                    <span class="font-eyebrow text-eyebrow text-gold-glint uppercase tracking-widest capitalize"><%= product.category %> <%= product.specs ? '• Rectangle' : '' %></span>
+                </div>
+                <h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4 text-balance"><%= product.name %></h1>
+                
+                <!-- Color/Variant Name -->
+                <% if (product.colorName) { %>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-6"><%= product.colorName %></p>
+                <% } %>
+                
+                <!-- Price -->
+                <div class="mb-8 pb-8 border-b border-outline-variant/30">
+                    <p class="font-headline-md text-headline-md text-primary font-bold"><%= product.priceFormatted %></p>
+                    <p class="font-body-md text-body-md text-outline mt-2 text-sm">Lenses calculated after prescription review.</p>
+                </div>
+
+                <!-- Color Swatches (Visual Browsing) -->
+                <% if (product.colors && product.colors.length > 0) { %>
+                <div class="mb-8">
+                    <p class="font-label-sm text-label-sm text-primary mb-3">Color: <span class="font-normal text-on-surface-variant ml-1"><%= product.colors[0].name %></span></p>
+                    <div class="flex gap-3">
+                        <% product.colors.forEach((color, index) => { %>
+                            <button aria-label="<%= color.name %>" class="w-10 h-10 rounded-full border border-outline-variant/30 hover:border-primary transition-colors cursor-pointer <%= index === 0 ? 'ring-2 ring-primary-fixed ring-offset-2 ring-offset-surface' : '' %>" style="background-color: <%= color.hex %>;"></button>
+                        <% }) %>
+                    </div>
+                </div>
+                <% } %>
+
+                <!-- Primary Actions -->
+                <div class="flex flex-col gap-4 mb-10">
+                    <a href="https://wa.me/91<%= typeof whatsappNumber !== 'undefined' && whatsappNumber ? whatsappNumber : '7070781424' %>?text=<%= encodeURIComponent('Hi, I am interested in the ' + product.name + ' (' + product.priceFormatted + '). Please share availability and details.') %>" target="_blank" rel="noopener noreferrer" class="bg-primary text-on-primary font-button text-button uppercase tracking-widest px-8 py-4 rounded text-center hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined text-[18px]">chat</span>
+                        Enquire on WhatsApp
+                    </a>
+                    <a href="/book" class="bg-transparent border border-primary text-primary font-button text-button uppercase tracking-widest px-8 py-4 rounded text-center hover:bg-primary-fixed/20 transition-colors">
+                        Book Store Try-On
+                    </a>
+                </div>
+
+                <!-- Accordion Details (Minimalist) -->
+                <div class="flex flex-col border-t border-outline-variant/30">
+                    <!-- Frame Details -->
+                    <details class="group py-4 border-b border-outline-variant/30 cursor-pointer" open>
+                        <summary class="flex justify-between items-center font-label-sm text-label-sm text-primary list-none">
+                            Description & Details
+                            <span class="material-symbols-outlined text-outline group-open:rotate-180 transition-transform">expand_more</span>
+                        </summary>
+                        <div class="pt-4 pb-2 font-body-md text-body-md text-on-surface-variant">
+                            <p><%= product.description || product.shortDescription || 'A timeless classic redefined for modern comfort and style.' %></p>
+                        </div>
+                    </details>
+                    <!-- Material -->
+                    <% if (product.material) { %>
+                    <details class="group py-4 border-b border-outline-variant/30 cursor-pointer">
+                        <summary class="flex justify-between items-center font-label-sm text-label-sm text-primary list-none">
+                            Material & Craftsmanship
+                            <span class="material-symbols-outlined text-outline group-open:rotate-180 transition-transform">expand_more</span>
+                        </summary>
+                        <div class="pt-4 pb-2 font-body-md text-body-md text-on-surface-variant">
+                            <p><%= product.material %></p>
+                        </div>
+                    </details>
+                    <% } %>
+                    <!-- Fit & Sizing -->
+                    <% if (product.specs) { %>
+                    <details class="group py-4 border-b border-outline-variant/30 cursor-pointer">
+                        <summary class="flex justify-between items-center font-label-sm text-label-sm text-primary list-none">
+                            Fit & Sizing
+                            <span class="material-symbols-outlined text-outline group-open:rotate-180 transition-transform">expand_more</span>
+                        </summary>
+                        <div class="pt-4 pb-2 font-body-md text-body-md text-on-surface-variant">
+                            <p><%= product.specs %></p>
+                        </div>
+                    </details>
+                    <% } %>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Related Products -->
+    <% if (relatedProducts && relatedProducts.length > 0) { %>
+    <div class="pt-section-gap-desktop border-t border-outline-variant/30 mt-8 md:mt-16">
+        <div class="flex justify-between items-end mb-8">
+            <h2 class="font-headline-md text-headline-md text-primary">Curated For You</h2>
+            <a href="/shop" class="hidden md:inline-block font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors border-b border-primary/30 pb-1">View All Collections</a>
+        </div>
+        <div class="flex md:grid md:grid-cols-4 gap-6 overflow-x-auto pb-8 snap-x snap-mandatory hide-scrollbar">
+            <% relatedProducts.forEach(rel => { %>
+                <a href="/product/<%= rel.slug || rel.id %>" class="min-w-[280px] md:min-w-0 snap-start group cursor-pointer bg-surface-white rounded-lg p-4 hover-ambient-shadow transition-all duration-300">
+                    <div class="aspect-[4/3] bg-surface-container-lowest overflow-hidden mb-4 rounded relative flex items-center justify-center">
+                        <img class="object-cover w-full h-full mix-blend-multiply group-hover:scale-105 transition-transform duration-500" alt="<%= rel.name %>" src="<%= rel.images[0] %>"/>
+                        <% if (rel.badge) { %>
+                            <div class="absolute top-2 left-2 bg-surface-dim/50 backdrop-blur text-xs px-2 py-0.5 rounded text-primary font-bold z-10"><%= rel.badge %></div>
+                        <% } %>
+                    </div>
+                    <div class="text-center">
+                        <span class="font-eyebrow text-eyebrow text-gold-glint uppercase block mb-1">Resight</span>
+                        <h3 class="font-body-md text-body-md text-primary mb-2"><%= rel.name %></h3>
+                        <span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors border-b border-transparent group-hover:border-primary/30 pb-0.5 inline-block"><%= rel.priceFormatted %></span>
+                    </div>
+                </a>
+            <% }) %>
+        </div>
+    </div>
+    <% } %>
+</main>
+
+<%- include('partials/mobile-sticky-cta', { whatsappMessage: 'Hi, I would like to enquire about ' + product.name }) %>
+<%- include('partials/footer') %>
+<%- include('partials/bottom-nav', { currentPage: 'shop' }) %>
+
+<style>
+/* Hide scrollbar for horizontal scroll on mobile */
+.hide-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.hover-ambient-shadow:hover {
+    box-shadow: 0 20px 40px -10px rgba(0, 40, 50, 0.05);
+    transform: translateY(-2px);
+}
+</style>
+
+</body>
+</html>

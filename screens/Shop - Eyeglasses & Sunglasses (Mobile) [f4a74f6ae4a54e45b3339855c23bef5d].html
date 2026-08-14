@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shop - Resight</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-white": "#FFFFFF",
+                        "secondary-fixed": "#adedfb",
+                        "primary": "#002832",
+                        "outline": "#71787b",
+                        "tertiary": "#312100",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#baeafc",
+                        "surface-dim": "#dcdad4",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#9fcedf",
+                        "on-tertiary-fixed-variant": "#5b4310",
+                        "inverse-surface": "#30312d",
+                        "surface-tint": "#366574",
+                        "on-background": "#1b1c18",
+                        "tertiary-fixed-dim": "#e5c183",
+                        "tertiary-fixed": "#ffdea7",
+                        "outline-variant": "#c0c8cb",
+                        "secondary": "#226773",
+                        "tertiary-container": "#4c3503",
+                        "surface": "#fbf9f3",
+                        "on-surface-variant": "#41484b",
+                        "background": "#fbf9f3",
+                        "secondary-container": "#aaeaf8",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f3f1eb",
+                        "on-tertiary-container": "#bf9e63",
+                        "on-secondary-container": "#276b77",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-primary-fixed-variant": "#1b4d5b",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#063f4d",
+                        "surface-container-high": "#eae8e2",
+                        "surface-bright": "#fbf9f3",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e4e2dd",
+                        "surface-container-low": "#f5f3ed",
+                        "ink-dark": "#031F26",
+                        "primary-fixed-dim": "#9fcedf",
+                        "surface-container": "#f0eee8",
+                        "on-tertiary-fixed": "#271900",
+                        "on-surface": "#1b1c18",
+                        "gold-glint": "#D4BB8D",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#7caabb",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#001f27",
+                        "on-secondary-fixed": "#001f25",
+                        "on-secondary-fixed-variant": "#004e5a",
+                        "secondary-fixed-dim": "#91d1de"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "section-gap-desktop": "120px",
+                        "section-gap-mobile": "64px",
+                        "stack-lg": "32px"
+                    },
+                    fontFamily: {
+                        "button": ["Sora"],
+                        "headline-md": ["Sora"],
+                        "display-hero": ["Sora"],
+                        "eyebrow": ["Sora"],
+                        "label-sm": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "headline-lg-mobile": ["Sora"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg": ["Sora"]
+                    },
+                    fontSize: {
+                        "button": ["14px", { lineHeight: "1", letterSpacing: "0.05em", fontWeight: "600" }],
+                        "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+                        "display-hero": ["72px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "600" }],
+                        "eyebrow": ["12px", { lineHeight: "1.5", letterSpacing: "0.15em", fontWeight: "700" }],
+                        "label-sm": ["14px", { lineHeight: "1.4", letterSpacing: "0.02em", fontWeight: "600" }],
+                        "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "headline-lg-mobile": ["32px", { lineHeight: "1.2", fontWeight: "500" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Mobile Sticky CTA area padding to avoid content hiding */
+        .pb-safe-cta {
+            padding-bottom: calc(env(safe-area-inset-bottom) + 140px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md antialiased pb-safe-cta">
+<!-- Mobile Top Navigation (Simplified for Shop Context, suppressing main top nav as per rules for mobile responsive pivot, assuming full nav is hidden md:flex) -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 md:hidden">
+<div class="flex justify-between items-center w-full px-5 py-4">
+<span class="font-headline-md text-headline-md font-bold text-primary">Resight</span>
+<button class="text-primary p-2">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-20 px-5">
+<!-- Compact Hero -->
+<section class="py-8 text-center">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-2">Curated Eyewear</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mx-auto">Discover our latest collection of premium frames, blending visionary optics with avant-garde aesthetics.</p>
+</section>
+<!-- Scrollable Category Filter -->
+<section class="mb-8">
+<div class="flex overflow-x-auto no-scrollbar gap-3 pb-2 -mx-5 px-5">
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-primary text-on-primary font-label-sm text-label-sm">All Frames</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-sm text-label-sm">Optical</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-sm text-label-sm">Sunglasses</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-sm text-label-sm">Titanium</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-sm text-label-sm">Acetate</button>
+</div>
+</section>
+<!-- 2-Column Premium Product Grid -->
+<section class="grid grid-cols-2 gap-4">
+<!-- Product Card 1 -->
+<article class="flex flex-col gap-3 group">
+<div class="relative aspect-[4/5] bg-surface-white rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A pair of sleek, modern titanium eyeglasses with geometric, octagonal lenses resting on a smooth, pale travertine marble slab. The lighting is soft, studio-quality, casting subtle shadows to emphasize the thin, precise metalwork. The overall aesthetic is minimalist, luxury fashion eyewear in a clean, light-mode setting with a muted, warm off-white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV5oHunWxNXDCmTggpr72lY_BeNgbgQjyR89_s52_FjVjp-L89MB-5U3Tx3CJM5cFk85FC36A7KpEv2pjBGfMXD8psZCLEO-6H4n1ID4CFpqeOFzxTYYBWc2L9CxIHnDwiZ8SwowEDo1IVlLqjqAxVBCiVK5TKYizzPWlzkBakEMpp26g9JdFKks5HhndAVCBpPFLdgfBcRT1wLDA3M2GTu-gf_egMZAUFGcaHfdUy2pmKdzS-lCW4tw"/>
+<span class="absolute top-2 left-2 bg-surface-white/90 backdrop-blur px-2 py-1 font-eyebrow text-eyebrow text-primary tracking-widest uppercase">New</span>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm text-gold-glint uppercase tracking-widest">Aura</h3>
+<p class="font-body-md text-body-md text-primary mt-1">Octagon Titanium</p>
+<a class="inline-block mt-2 font-label-sm text-label-sm text-secondary hover:text-primary transition-colors border-b border-secondary hover:border-primary pb-0.5" href="#">View Details</a>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="flex flex-col gap-3 group mt-8"> <!-- Asymmetric layout touch -->
+<div class="relative aspect-[4/5] bg-surface-white rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Thick, bold black acetate sunglasses with dark gradient lenses, positioned diagonally on a minimalist display stand. The background is a soft, warm off-white surface. High-contrast lighting highlights the glossy finish of the acetate and the precise curves of the frame. The mood is high-end editorial fashion, clean and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmrvvVjUU5GEnVhP92vNCY0Ycopv8FSOMDQCQL6l1ERjT0mrLMM_M_6TXen_86e5uOxZ9svovsYPaIm98uBc6eJcQiZcYUlhv-UXPqQKMyvOjVmrbi3fc3--lTg0MLyoipdGUeGySf_tt5dNUME00kz9py13oty-SmBD6eldy3h_z3stTLMQiBY5lvDIeWbW_GtPW4jb3gnEGimWF_OGVCF5WgW1CIvdQbR91VuCVIuID1NdB2PFYcfQ"/>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm text-gold-glint uppercase tracking-widest">Lumina</h3>
+<p class="font-body-md text-body-md text-primary mt-1">Bold Acetate Sun</p>
+<a class="inline-block mt-2 font-label-sm text-label-sm text-secondary hover:text-primary transition-colors border-b border-secondary hover:border-primary pb-0.5" href="#">View Details</a>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="flex flex-col gap-3 group">
+<div class="relative aspect-[4/5] bg-surface-white rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Delicate, round wire-frame eyeglasses in a warm champagne gold finish, delicately balancing on a small stack of premium textured paper. The environment is a bright, minimalist studio setting with soft, diffused natural light pouring in. The aesthetic speaks to understated luxury and precision craftsmanship, utilizing a soft, warm off-white palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtcu4B20OQLrBCBDURSxW_4JmUzjo63uHIRQq7tTfm1DZqZst_fxId8pG_p0wHL6V8JEMH0q_NMFfka3d8unI8boOg-hvNdp4O6LZJZHURmmB3UFlpFKt_7UPYGzVQm9clP2QBxBhYpQbPwh2tkdX3MEUwQoI71_hnERXjeUhZgZdlIqU94m3iMktlwK5Nh4xM26dE-Mxf3nXGnapDSqmzA3pueG5frEsThC3jDOP1u_qpAffxsEQBGQ"/>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm text-gold-glint uppercase tracking-widest">Orbit</h3>
+<p class="font-body-md text-body-md text-primary mt-1">Classic Round Wire</p>
+<a class="inline-block mt-2 font-label-sm text-label-sm text-secondary hover:text-primary transition-colors border-b border-secondary hover:border-primary pb-0.5" href="#">View Details</a>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="flex flex-col gap-3 group mt-8"> <!-- Asymmetric layout touch -->
+<div class="relative aspect-[4/5] bg-surface-white rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Translucent champagne-colored acetate eyeglasses featuring a soft square silhouette. The glasses are photographed against a pure, bright white background with a subtle, warm-toned shadow. The lighting is crisp and editorial, highlighting the clarity and premium quality of the frame material in a modern, minimalist context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnF1IcwVDi6oSaVm-MXcOoyizMUPOuq78_eVbrbLPWi9f_Rmkg6RhzkaKOvLD-WUEc2Rwtj7hS1U00B6x0hNy0gvrCEnKWP-D7gI6FXKywRCZR7ShxiposuxqpsdeZQujwwGkceLIV1Oq5ImCioe5uLZLB_0-0QQECb9W39xQdwwkqW2Q2o1M69Kis1WfMBtXMVtDmfh423Vi2IAXhLvT81q8D1UhqeRdeLD6XqbTS249-i-sFuOW9KA"/>
+<span class="absolute top-2 left-2 bg-surface-white/90 backdrop-blur px-2 py-1 font-eyebrow text-eyebrow text-primary tracking-widest uppercase">Handmade</span>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm text-gold-glint uppercase tracking-widest">Nova</h3>
+<p class="font-body-md text-body-md text-primary mt-1">Crystal Square</p>
+<a class="inline-block mt-2 font-label-sm text-label-sm text-secondary hover:text-primary transition-colors border-b border-secondary hover:border-primary pb-0.5" href="#">View Details</a>
+</div>
+</article>
+</section>
+</main>
+<!-- Mobile Sticky CTA (Contextual Enquiry Actions) -->
+<div class="fixed bottom-[70px] left-0 w-full px-5 py-3 bg-surface/95 backdrop-blur-lg border-t border-outline-variant/20 z-40 md:hidden flex gap-3 shadow-[0_-10px_30px_rgba(0,40,50,0.05)]">
+<button class="flex-1 bg-primary text-on-primary font-button text-button uppercase py-4 px-4 flex items-center justify-center gap-2 rounded">
+            Book Appointment
+        </button>
+<button class="w-14 bg-secondary text-on-secondary flex items-center justify-center rounded border border-primary">
+<span class="material-symbols-outlined text-on-secondary" data-icon="forum">forum</span>
+</button>
+</div>
+<!-- BottomNavBar JSON Component Injection -->
+<nav class="fixed bottom-0 w-full z-50 md:hidden bg-surface dark:bg-surface-dim shadow-lg border-t border-outline-variant/20 shadow-2xl fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe">
+<!-- Shop is Active -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container scale-110 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold active:bg-surface-container scale-110 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="reorder" style="font-variation-settings: 'FILL' 1;">reorder</span>
+<span class="font-label-sm text-label-sm mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container scale-110 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span class="font-label-sm text-label-sm mt-1">Book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container scale-110 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<span class="font-label-sm text-label-sm mt-1">Visit</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container scale-110 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="font-label-sm text-label-sm mt-1">Chat</span>
+</a>
+</nav>
+</body></html>

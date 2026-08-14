@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Resight Eyecare &amp; Eyewear - Eye Check-Up</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Sora:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-white": "#FFFFFF",
+                    "secondary-fixed": "#adedfb",
+                    "primary": "#002832",
+                    "outline": "#71787b",
+                    "tertiary": "#312100",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#baeafc",
+                    "surface-dim": "#dcdad4",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#9fcedf",
+                    "on-tertiary-fixed-variant": "#5b4310",
+                    "inverse-surface": "#30312d",
+                    "surface-tint": "#366574",
+                    "on-background": "#1b1c18",
+                    "tertiary-fixed-dim": "#e5c183",
+                    "tertiary-fixed": "#ffdea7",
+                    "outline-variant": "#c0c8cb",
+                    "secondary": "#226773",
+                    "tertiary-container": "#4c3503",
+                    "surface": "#fbf9f3",
+                    "on-surface-variant": "#41484b",
+                    "background": "#fbf9f3",
+                    "secondary-container": "#aaeaf8",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f3f1eb",
+                    "on-tertiary-container": "#bf9e63",
+                    "on-secondary-container": "#276b77",
+                    "surface-container-highest": "#e4e2dd",
+                    "on-primary-fixed-variant": "#1b4d5b",
+                    "on-error-container": "#93000a",
+                    "primary-container": "#063f4d",
+                    "surface-container-high": "#eae8e2",
+                    "surface-bright": "#fbf9f3",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e4e2dd",
+                    "surface-container-low": "#f5f3ed",
+                    "ink-dark": "#031F26",
+                    "primary-fixed-dim": "#9fcedf",
+                    "surface-container": "#f0eee8",
+                    "on-tertiary-fixed": "#271900",
+                    "on-surface": "#1b1c18",
+                    "gold-glint": "#D4BB8D",
+                    "on-primary": "#ffffff",
+                    "on-primary-container": "#7caabb",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#001f27",
+                    "on-secondary-fixed": "#001f25",
+                    "on-secondary-fixed-variant": "#004e5a",
+                    "secondary-fixed-dim": "#91d1de"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "gutter": "24px",
+                    "section-gap-desktop": "120px",
+                    "section-gap-mobile": "64px",
+                    "stack-lg": "32px"
+            },
+            "fontFamily": {
+                    "button": [
+                            "Sora"
+                    ],
+                    "headline-md": [
+                            "Sora"
+                    ],
+                    "display-hero": [
+                            "Sora"
+                    ],
+                    "eyebrow": [
+                            "Sora"
+                    ],
+                    "label-sm": [
+                            "Manrope"
+                    ],
+                    "body-md": [
+                            "Manrope"
+                    ],
+                    "headline-lg-mobile": [
+                            "Sora"
+                    ],
+                    "body-lg": [
+                            "Manrope"
+                    ],
+                    "headline-lg": [
+                            "Sora"
+                    ]
+            },
+            "fontSize": {
+                    "button": [
+                            "14px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "display-hero": [
+                            "72px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "eyebrow": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "letterSpacing": "0.15em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-sm": [
+                            "14px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "500"
+                            }
+                    ]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #F7F5EF; /* Soft Warm Off-White fallback */
+        }
+        .bg-gradient-radial {
+            background: radial-gradient(circle, var(--tw-gradient-stops));
+        }
+        /* Mobile specific adjustments to ensure BottomNavBar visibility doesn't overlap content */
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 20px);
+        }
+        .main-content {
+            padding-bottom: calc(80px + env(safe-area-inset-bottom, 20px));
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased overflow-x-hidden min-h-screen relative main-content selection:bg-gold-glint selection:text-white">
+<!-- TopNavBar (Web Only) -->
+<header class="hidden md:flex fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md justify-between items-center w-full px-8 py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed" href="#">Resight</a>
+<nav class="flex gap-8">
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">Home</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">Shop</a>
+<a class="font-button text-button uppercase tracking-widest text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 hover:opacity-80 transition-opacity" href="#">Eye Check-Up</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">About</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">Visit Us</a>
+</nav>
+<button class="bg-primary text-white font-button text-button px-[32px] py-[16px] rounded hover:opacity-80 transition-opacity">Book Free Eye Check-Up</button>
+</header>
+<!-- Mobile Top Header (Simplified) -->
+<header class="md:hidden flex justify-between items-center p-5 bg-surface/90 backdrop-blur-md sticky top-0 z-40 border-b border-outline-variant/20">
+<span class="font-headline-md text-[24px] font-bold text-primary tracking-tight">Resight</span>
+<button class="text-primary p-2">
+<span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+</button>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative w-full h-[530px] md:h-[618px] flex items-end pb-12 px-5 md:px-20 mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover" data-alt="A sophisticated macro photograph of an eye examination instrument. The lighting is soft and cinematic, casting subtle reflections on the metallic and glass surfaces. The composition is off-center, leaving negative space for text. The color palette features deep teals, warm whites, and subtle gold accents, conveying luxury and high-end medical precision rather than a clinical environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkBY70lBLUHRZE3RigC1bebs0TV4CXxQZjYV43Xgd4M7r_y--ySYrk3p5h24s9cNGKMYw2dDbquv2cEXFuWuN1PqEpKsF3mRh5GhXWwT7SXXd8ljQOLShKROehUgKBLuWn43STG_9pnhQU0qawsd4F9a-UBlo8Txq_KLAY6RikLi4g3eh-ByCOYw7r_sSZOMIaGEwbYSLL4gNBeIlT6hcdVIJhRhC1ekrm698BxqZ2LAU7Veb8GIseNA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 max-w-2xl text-white">
+<span class="font-eyebrow text-eyebrow uppercase tracking-widest text-gold-glint block mb-4">Precision Vision Care</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-hero md:text-display-hero text-white mb-6">Clarity. Redefined.</h1>
+<p class="font-body-lg text-body-lg text-white/90 mb-8 max-w-md">Experience a comprehensive, luxury eye examination designed to elevate your vision and protect your optical health.</p>
+<button class="bg-white text-primary font-button text-button px-[32px] py-[16px] rounded hover:bg-surface-container transition-colors shadow-lg hover:shadow-2xl" onclick="document.getElementById('booking-section').scrollIntoView({behavior: 'smooth'})">
+                    Book Free Check-Up
+                </button>
+</div>
+</section>
+<!-- Doctor Profile Section -->
+<section class="px-5 md:px-20 max-w-container-max mx-auto mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="flex flex-col md:flex-row gap-12 md:gap-24 items-center">
+<div class="w-full md:w-1/2 relative group">
+<!-- Subtle offset square behind image -->
+<div class="absolute top-4 -left-4 w-full h-full bg-surface-container-high rounded-xl -z-10 transition-transform group-hover:-translate-x-2 group-hover:-translate-y-2 duration-500"></div>
+<img class="w-full aspect-[4/5] object-cover rounded-xl shadow-lg border border-outline-variant/10" data-alt="A portrait of a distinguished optometrist in a stylish, well-lit boutique setting. They are wearing modern, fashionable eyewear and a subtle, high-quality white coat over professional attire. The background is slightly out of focus, showing wooden shelves with premium glasses frames. The mood is warm, welcoming, and highly professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe8LPFwSnm6CXTkIGMtQEk4p2TZrr9Y6hwxhePd714-H2kyp7vvVuI2NyJcIBRBBWrbAG5DZKCuphiwt5woAFahMtyW5jETCDQhs2B6PkL5Mr90kM8KuTrdMAK-nfc3_all_aQlEWIP85cEvEnXDNJ8shXtONYgMVOOAQEDgvmx6rUbqyChvyxQ61H-7FFtmZmt-PCiAnmb6affsTf7Rtu9UAf2oTkWYUE16g73QfGpRvMqQSvZv4kZA"/>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<span class="font-eyebrow text-eyebrow text-gold-glint uppercase tracking-widest">Expert Care</span>
+<h2 class="font-headline-md text-headline-md text-primary">Dr. Alistair Vance, OD</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        With over 15 years of experience in high-acuity refractive care, Dr. Vance combines cutting-edge diagnostic technology with a personalized approach to your visual health.
+                    </p>
+<ul class="space-y-4 pt-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">verified</span>
+<span class="font-body-md text-body-md text-on-surface">Fellow of the American Academy of Optometry</span>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">visibility</span>
+<span class="font-body-md text-body-md text-on-surface">Specialist in Complex Refractive Errors</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Booking Form Section -->
+<section class="px-5 md:px-20 max-w-container-max mx-auto mb-section-gap-mobile md:mb-section-gap-desktop" id="booking-section">
+<div class="bg-surface-white rounded-2xl shadow-sm border border-outline-variant/20 p-8 md:p-16 relative overflow-hidden">
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-container rounded-full blur-3xl opacity-20 -mr-32 -mt-32 pointer-events-none"></div>
+<div class="max-w-xl mx-auto relative z-10">
+<div class="text-center mb-10">
+<h2 class="font-headline-md text-headline-md text-primary mb-3">Schedule Your Visit</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Select your preferred date and time for a complimentary comprehensive check-up.</p>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface block" for="name">Full Name</label>
+<input class="w-full border-0 border-b-2 border-outline-variant/50 bg-transparent py-3 px-0 focus:ring-0 focus:border-secondary transition-colors font-body-md placeholder:text-outline" id="name" placeholder="Enter your full name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface block" for="phone">Phone Number</label>
+<input class="w-full border-0 border-b-2 border-outline-variant/50 bg-transparent py-3 px-0 focus:ring-0 focus:border-secondary transition-colors font-body-md placeholder:text-outline" id="phone" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface block" for="date">Preferred Date</label>
+<input class="w-full border-0 border-b-2 border-outline-variant/50 bg-transparent py-3 px-0 focus:ring-0 focus:border-secondary transition-colors font-body-md text-on-surface" id="date" type="date"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface block" for="time">Preferred Time</label>
+<select class="w-full border-0 border-b-2 border-outline-variant/50 bg-transparent py-3 px-0 focus:ring-0 focus:border-secondary transition-colors font-body-md text-on-surface" id="time">
+<option disabled="" selected="" value="">Select time</option>
+<option value="morning">Morning (9AM - 12PM)</option>
+<option value="afternoon">Afternoon (1PM - 5PM)</option>
+</select>
+</div>
+</div>
+<button class="w-full bg-primary text-white font-button text-button py-[16px] rounded hover:opacity-90 transition-opacity mt-8 shadow-md" type="button">
+                            Confirm Appointment
+                        </button>
+<p class="text-center font-label-sm text-label-sm text-outline mt-4">We will contact you to confirm the exact time slot.</p>
+</form>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="px-5 md:px-20 max-w-3xl mx-auto mb-section-gap-mobile md:mb-section-gap-desktop">
+<h2 class="font-headline-md text-headline-md text-primary mb-8 text-center">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<details class="group bg-surface-white border border-outline-variant/20 rounded-lg open:shadow-md transition-shadow">
+<summary class="font-body-lg text-body-lg text-primary font-medium p-6 cursor-pointer list-none flex justify-between items-center">
+                        How long does a comprehensive eye check-up take?
+                        <span class="material-symbols-outlined text-gold-glint transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-0 font-body-md text-body-md text-on-surface-variant">
+                        Our comprehensive eye examinations typically take between 30 to 45 minutes. We take our time to ensure a thorough assessment of your visual acuity and eye health, without rushing the process.
+                    </div>
+</details>
+<!-- FAQ Item 2 -->
+<details class="group bg-surface-white border border-outline-variant/20 rounded-lg open:shadow-md transition-shadow">
+<summary class="font-body-lg text-body-lg text-primary font-medium p-6 cursor-pointer list-none flex justify-between items-center">
+                        Is the check-up truly free?
+                        <span class="material-symbols-outlined text-gold-glint transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-0 font-body-md text-body-md text-on-surface-variant">
+                        Yes, your initial comprehensive check-up is entirely complimentary. If advanced diagnostic imaging or specific medical treatments are required, we will transparently discuss any potential costs before proceeding.
+                    </div>
+</details>
+<!-- FAQ Item 3 -->
+<details class="group bg-surface-white border border-outline-variant/20 rounded-lg open:shadow-md transition-shadow">
+<summary class="font-body-lg text-body-lg text-primary font-medium p-6 cursor-pointer list-none flex justify-between items-center">
+                        Should I bring my current glasses?
+                        <span class="material-symbols-outlined text-gold-glint transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 pt-0 font-body-md text-body-md text-on-surface-variant">
+                        Absolutely. Please bring your current eyeglasses, sunglasses, and contact lens information if applicable. This helps our optometrists understand your current prescription and lifestyle needs to better tailor our recommendations.
+                    </div>
+</details>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-primary-container flex flex-col md:flex-row justify-between items-start px-20 py-16 gap-stack-lg mb-20 md:mb-0">
+<div>
+<div class="font-headline-md text-headline-md text-gold-glint mb-4">Resight</div>
+<p class="font-body-md text-body-md text-on-primary dark:text-on-primary-container max-w-xs">
+                Luxury eyecare and curated eyewear for the modern visionary.
+            </p>
+</div>
+<div class="flex flex-col gap-4">
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-white transition-colors hover:text-gold-glint" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-white transition-colors hover:text-gold-glint" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-white transition-colors hover:text-gold-glint" href="#">Shipping &amp; Returns</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-white transition-colors hover:text-gold-glint" href="#">FAQ</a>
+</div>
+<div class="font-body-md text-body-md text-on-primary/50 self-end md:self-start mt-8 md:mt-0">
+            © 2024 Resight Eyecare &amp; Eyewear. All rights reserved.
+        </div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 md:hidden bg-surface dark:bg-surface-dim shadow-lg border-t border-outline-variant/20 shadow-2xl fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container scale-110 duration-300 w-16 p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<!-- Shop -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container scale-110 duration-300 w-16 p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1">reorder</span>
+<span class="font-label-sm text-label-sm">Shop</span>
+</a>
+<!-- Book (Active based on Intent: Eye Check-Up = Book) -->
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold active:bg-surface-container scale-110 duration-300 w-16 p-2 rounded-xl bg-surface-container-high/50" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="font-label-sm text-label-sm">Book</span>
+</a>
+<!-- Visit -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container scale-110 duration-300 w-16 p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1">location_on</span>
+<span class="font-label-sm text-label-sm">Visit</span>
+</a>
+<!-- Chat -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container scale-110 duration-300 w-16 p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1">chat</span>
+<span class="font-label-sm text-label-sm">Chat</span>
+</a>
+</nav>
+<script>
+        // Simple FAQ toggle logic to ensure smooth behavior if needed beyond details/summary
+        const detailsElements = document.querySelectorAll('details');
+        detailsElements.forEach(targetDetail => {
+            targetDetail.addEventListener('click', () => {
+                // Close all others
+                detailsElements.forEach(detail => {
+                    if (detail !== targetDetail) {
+                        detail.removeAttribute('open');
+                    }
+                });
+            });
+        });
+    </script>
+</body></html>

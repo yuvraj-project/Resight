@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Resight Eyecare &amp; Eyewear</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-white": "#FFFFFF",
+                        "secondary-fixed": "#adedfb",
+                        "primary": "#002832",
+                        "outline": "#71787b",
+                        "tertiary": "#312100",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#baeafc",
+                        "surface-dim": "#dcdad4",
+                        "error-container": "#ffdad6",
+                        "inverse-primary": "#9fcedf",
+                        "on-tertiary-fixed-variant": "#5b4310",
+                        "inverse-surface": "#30312d",
+                        "surface-tint": "#366574",
+                        "on-background": "#1b1c18",
+                        "tertiary-fixed-dim": "#e5c183",
+                        "tertiary-fixed": "#ffdea7",
+                        "outline-variant": "#c0c8cb",
+                        "secondary": "#226773",
+                        "tertiary-container": "#4c3503",
+                        "surface": "#fbf9f3",
+                        "on-surface-variant": "#41484b",
+                        "background": "#fbf9f3",
+                        "secondary-container": "#aaeaf8",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-on-surface": "#f3f1eb",
+                        "on-tertiary-container": "#bf9e63",
+                        "on-secondary-container": "#276b77",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-primary-fixed-variant": "#1b4d5b",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#063f4d",
+                        "surface-container-high": "#eae8e2",
+                        "surface-bright": "#fbf9f3",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e4e2dd",
+                        "surface-container-low": "#f5f3ed",
+                        "ink-dark": "#031F26",
+                        "primary-fixed-dim": "#9fcedf",
+                        "surface-container": "#f0eee8",
+                        "on-tertiary-fixed": "#271900",
+                        "on-surface": "#1b1c18",
+                        "gold-glint": "#D4BB8D",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#7caabb",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#001f27",
+                        "on-secondary-fixed": "#001f25",
+                        "on-secondary-fixed-variant": "#004e5a",
+                        "secondary-fixed-dim": "#91d1de"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "section-gap-desktop": "120px",
+                        "section-gap-mobile": "64px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "button": ["Sora"],
+                        "headline-md": ["Sora"],
+                        "display-hero": ["Sora"],
+                        "eyebrow": ["Sora"],
+                        "label-sm": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "headline-lg-mobile": ["Sora"],
+                        "body-lg": ["Manrope"],
+                        "headline-lg": ["Sora"]
+                    },
+                    "fontSize": {
+                        "button": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "display-hero": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "eyebrow": ["12px", { "lineHeight": "1.5", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "label-sm": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface antialiased overflow-x-hidden selection:bg-gold-glint selection:text-white">
+<!-- TopNavBar -->
+<nav class="hidden md:flex fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center w-full px-8 py-4 max-w-container-max mx-auto left-1/2 -translate-x-1/2">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed uppercase tracking-tight" href="#">Resight</a>
+<div class="flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-button text-button uppercase tracking-widest hover:opacity-80 transition-opacity" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-button text-button uppercase tracking-widest hover:opacity-80 transition-opacity" href="#">Shop</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-button text-button uppercase tracking-widest hover:opacity-80 transition-opacity" href="#">Eye Check-Up</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-button text-button uppercase tracking-widest hover:opacity-80 transition-opacity" href="#">About</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors font-button text-button uppercase tracking-widest hover:opacity-80 transition-opacity" href="#">Visit Us</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</button>
+<button class="bg-primary text-on-primary px-8 py-4 font-button text-button uppercase tracking-widest hover:opacity-90 transition-opacity">
+                Book Free Eye Check-Up
+            </button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="pt-[100px] md:pt-[120px] pb-section-gap-mobile md:pb-section-gap-desktop">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-5 md:px-[80px] mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="flex flex-col md:flex-row gap-8 md:gap-16 items-center">
+<div class="w-full md:w-1/2 z-10">
+<h1 class="font-display-hero text-display-hero text-primary mb-6">A Better Way to See Yourself.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        Resight was created around a simple idea — eyewear should help you see clearly and feel confident in what you wear.
+                    </p>
+</div>
+<div class="w-full md:w-1/2 relative h-[500px] md:h-[700px] md:-mt-20">
+<img class="w-full h-full object-cover rounded-none" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant red. The mood is serene yet technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl3ZLFzDkwgX5QXkde6TraG663Zkv5t1FrgMn5q5PjTw1H_-dSuGhIxgMnXGD4fQ3DcvpRDyYp1IMiuWyc8i-whpgRppbrVb-AI8-yATe5aI2hy7tqjo8UjPc6Qyn9F0iexJyC7GGlmcG2BAfpawJzDd4siqtrFeng0_nff9y9Lu2v7cTaZaujvISToMJTljXiHk167EnuEPGoafuo4qXu2_hssFNsvOAjlVEKbTGJHi7mLXQo4Doy_Q"/>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="bg-surface-container-low py-section-gap-mobile md:py-section-gap-desktop mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="max-w-container-max mx-auto px-5 md:px-[80px]">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left divide-y md:divide-y-0 md:divide-x divide-outline-variant/30">
+<div class="pt-8 md:pt-0 px-8">
+<p class="font-display-hero text-display-hero text-primary">5+</p>
+<p class="font-eyebrow text-eyebrow text-gold-glint mt-4 uppercase">Years of Vision</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Delivering precision eyecare and curated fashion eyewear since our inception.</p>
+</div>
+<div class="pt-8 md:pt-0 px-8">
+<p class="font-display-hero text-display-hero text-primary">2</p>
+<p class="font-eyebrow text-eyebrow text-gold-glint mt-4 uppercase">Core Categories</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Specializing in high-end optical frames and premium polarized sunglasses.</p>
+</div>
+<div class="pt-8 md:pt-0 px-8">
+<p class="font-display-hero text-display-hero text-primary">All</p>
+<p class="font-eyebrow text-eyebrow text-gold-glint mt-4 uppercase">Men, Women, Kids</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">A diverse collection designed to frame every face with sophistication.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-container-max mx-auto px-5 md:px-[80px] text-center">
+<div class="bg-surface-white p-12 md:p-24 border border-outline-variant/30 relative overflow-hidden group hover:shadow-2xl hover:shadow-secondary/5 transition-shadow duration-500">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity duration-500 pointer-events-none"></div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">Ready to Reframe Your Vision?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl mx-auto">Explore our curated collections or book a comprehensive eye examination with our expert optometrists today.</p>
+<div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+<button class="bg-primary text-on-primary px-8 py-4 font-button text-button uppercase tracking-widest hover:opacity-90 transition-opacity w-full sm:w-auto">
+                        Book Appointment
+                    </button>
+<button class="bg-transparent border border-primary text-primary px-8 py-4 font-button text-button uppercase tracking-widest hover:bg-surface-container transition-colors w-full sm:w-auto">
+                        Explore Collections
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-primary-container bg-primary flex flex-col md:flex-row justify-between items-start px-20 py-16 gap-stack-lg relative z-10">
+<div class="w-full md:w-1/3">
+<span class="font-headline-md text-headline-md text-gold-glint uppercase tracking-tight block mb-4">Resight</span>
+<p class="font-body-md text-body-md text-on-primary/70">
+                © 2024 Resight Eyecare &amp; Eyewear. All rights reserved.
+            </p>
+</div>
+<div class="w-full md:w-2/3 flex flex-wrap gap-8 md:justify-end">
+<a class="text-on-primary/70 hover:text-white transition-colors font-body-md text-body-md hover:text-gold-glint" href="#">Privacy Policy</a>
+<a class="text-on-primary/70 hover:text-white transition-colors font-body-md text-body-md hover:text-gold-glint" href="#">Terms of Service</a>
+<a class="text-on-primary/70 hover:text-white transition-colors font-body-md text-body-md hover:text-gold-glint" href="#">Shipping &amp; Returns</a>
+<a class="text-on-primary/70 hover:text-white transition-colors font-body-md text-body-md hover:text-gold-glint" href="#">FAQ</a>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-surface dark:bg-surface-dim shadow-2xl border-t border-outline-variant/20 fixed bottom-0 w-full z-50 md:hidden z-50">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container group" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-110 duration-300">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container group" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-110 duration-300">reorder</span>
+<span class="font-label-sm text-label-sm">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container group" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-110 duration-300">calendar_today</span>
+<span class="font-label-sm text-label-sm">Book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold active:bg-surface-container group" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-110 duration-300" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-sm text-label-sm">Visit</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container group" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-110 duration-300">chat</span>
+<span class="font-label-sm text-label-sm">Chat</span>
+</a>
+</nav>
+</body></html>

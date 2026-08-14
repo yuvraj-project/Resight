@@ -1,0 +1,140 @@
+{
+  "colorMode": "LIGHT",
+  "font": "SORA",
+  "roundness": "ROUND_FOUR",
+  "customColor": "#063f4d",
+  "headlineFont": "SORA",
+  "bodyFont": "MANROPE",
+  "labelFont": "MANROPE",
+  "namedColors": {
+    "background": "#fbf9f3",
+    "error": "#ba1a1a",
+    "error_container": "#ffdad6",
+    "gold-glint": "#D4BB8D",
+    "ink-dark": "#031F26",
+    "inverse_on_surface": "#f3f1eb",
+    "inverse_primary": "#9fcedf",
+    "inverse_surface": "#30312d",
+    "on_background": "#1b1c18",
+    "on_error": "#ffffff",
+    "on_error_container": "#93000a",
+    "on_primary": "#ffffff",
+    "on_primary_container": "#7caabb",
+    "on_primary_fixed": "#001f27",
+    "on_primary_fixed_variant": "#1b4d5b",
+    "on_secondary": "#ffffff",
+    "on_secondary_container": "#276b77",
+    "on_secondary_fixed": "#001f25",
+    "on_secondary_fixed_variant": "#004e5a",
+    "on_surface": "#1b1c18",
+    "on_surface_variant": "#41484b",
+    "on_tertiary": "#ffffff",
+    "on_tertiary_container": "#bf9e63",
+    "on_tertiary_fixed": "#271900",
+    "on_tertiary_fixed_variant": "#5b4310",
+    "outline": "#71787b",
+    "outline_variant": "#c0c8cb",
+    "primary": "#002832",
+    "primary_container": "#063f4d",
+    "primary_fixed": "#baeafc",
+    "primary_fixed_dim": "#9fcedf",
+    "secondary": "#226773",
+    "secondary_container": "#aaeaf8",
+    "secondary_fixed": "#adedfb",
+    "secondary_fixed_dim": "#91d1de",
+    "surface": "#fbf9f3",
+    "surface-white": "#FFFFFF",
+    "surface_bright": "#fbf9f3",
+    "surface_container": "#f0eee8",
+    "surface_container_high": "#eae8e2",
+    "surface_container_highest": "#e4e2dd",
+    "surface_container_low": "#f5f3ed",
+    "surface_container_lowest": "#ffffff",
+    "surface_dim": "#dcdad4",
+    "surface_tint": "#366574",
+    "surface_variant": "#e4e2dd",
+    "tertiary": "#312100",
+    "tertiary_container": "#4c3503",
+    "tertiary_fixed": "#ffdea7",
+    "tertiary_fixed_dim": "#e5c183"
+  },
+  "designMd": "---\nname: Resight Vision\ncolors:\n  surface: '#fbf9f3'\n  surface-dim: '#dcdad4'\n  surface-bright: '#fbf9f3'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f5f3ed'\n  surface-container: '#f0eee8'\n  surface-container-high: '#eae8e2'\n  surface-container-highest: '#e4e2dd'\n  on-surface: '#1b1c18'\n  on-surface-variant: '#41484b'\n  inverse-surface: '#30312d'\n  inverse-on-surface: '#f3f1eb'\n  outline: '#71787b'\n  outline-variant: '#c0c8cb'\n  surface-tint: '#366574'\n  primary: '#002832'\n  on-primary: '#ffffff'\n  primary-container: '#063f4d'\n  on-primary-container: '#7caabb'\n  inverse-primary: '#9fcedf'\n  secondary: '#226773'\n  on-secondary: '#ffffff'\n  secondary-container: '#aaeaf8'\n  on-secondary-container: '#276b77'\n  tertiary: '#312100'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#4c3503'\n  on-tertiary-container: '#bf9e63'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#baeafc'\n  primary-fixed-dim: '#9fcedf'\n  on-primary-fixed: '#001f27'\n  on-primary-fixed-variant: '#1b4d5b'\n  secondary-fixed: '#adedfb'\n  secondary-fixed-dim: '#91d1de'\n  on-secondary-fixed: '#001f25'\n  on-secondary-fixed-variant: '#004e5a'\n  tertiary-fixed: '#ffdea7'\n  tertiary-fixed-dim: '#e5c183'\n  on-tertiary-fixed: '#271900'\n  on-tertiary-fixed-variant: '#5b4310'\n  background: '#fbf9f3'\n  on-background: '#1b1c18'\n  surface-variant: '#e4e2dd'\n  surface-white: '#FFFFFF'\n  ink-dark: '#031F26'\n  gold-glint: '#D4BB8D'\ntypography:\n  display-hero:\n    fontFamily: Sora\n    fontSize: 72px\n    fontWeight: '600'\n    lineHeight: '1.1'\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Sora\n    fontSize: 48px\n    fontWeight: '500'\n    lineHeight: '1.2'\n  headline-lg-mobile:\n    fontFamily: Sora\n    fontSize: 32px\n    fontWeight: '500'\n    lineHeight: '1.2'\n  headline-md:\n    fontFamily: Sora\n    fontSize: 32px\n    fontWeight: '500'\n    lineHeight: '1.3'\n  eyebrow:\n    fontFamily: Sora\n    fontSize: 12px\n    fontWeight: '700'\n    lineHeight: '1.5'\n    letterSpacing: 0.15em\n  body-lg:\n    fontFamily: Manrope\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: '1.6'\n  body-md:\n    fontFamily: Manrope\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: '1.6'\n  label-sm:\n    fontFamily: Manrope\n    fontSize: 14px\n    fontWeight: '600'\n    lineHeight: '1.4'\n    letterSpacing: 0.02em\n  button:\n    fontFamily: Sora\n    fontSize: 14px\n    fontWeight: '600'\n    lineHeight: '1'\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  section-gap-desktop: 120px\n  section-gap-mobile: 64px\n  gutter: 24px\n  container-max: 1280px\n  stack-sm: 8px\n  stack-md: 16px\n  stack-lg: 32px\n---\n\n## Brand & Style\nThe design system for Resight Eyecare & Eyewear is built on a **Luxury Boutique** aesthetic, blending the precision of high-end optometry with the allure of a fashion house. The brand personality is sophisticated, editorial, and curated, intentionally distancing itself from sterile medical environments.\n\nThe visual direction follows **Modern Minimalism** with a focus on asymmetrical layouts and high-contrast typography. It utilizes \"Premium Whitespace\" to allow product photography—treated as art—to breathe. The user experience is designed for \"Visual Browsing,\" where the UI facilitates discovery and high-intent inquiry rather than transactional e-commerce clutter.\n\n## Colors\nThe palette is a sophisticated interplay of deep architectural tones and warm, organic neutrals.\n\n- **Primary (Deep Teal):** Used for core brand moments, navigation backgrounds, and primary action states. It provides the \"anchor\" of professional trust.\n- **Secondary (Rich Teal):** Reserved for hover states and secondary interactive elements to provide depth without breaking the monochromatic teal foundation.\n- **Tertiary Accent (Warm Champagne Gold):** Used sparingly for \"The Glint\"—dividers, eyebrows, and premium badges. It signals luxury and craftsmanship.\n- **Background (Soft Warm Off-White):** The primary canvas. This color should be used for large section backgrounds to feel warmer and more inviting than pure white.\n- **Surface (White):** Used for cards and interactive components to create a subtle \"lift\" against the off-white background.\n\n## Typography\nThe system uses a high-contrast typographic scale to establish an editorial feel.\n\n- **Headlines:** Sora provides a geometric, modern structure. Large display sizes use tight tracking and leading to feel like a fashion magazine.\n- **Body:** Manrope is chosen for its exceptional legibility and neutral tone, ensuring clinical information and product details are easy to digest.\n- **Eyebrows:** Always use the `eyebrow` style in Gold or Primary Teal to introduce sections.\n- **Visual Hierarchy:** Contrast is achieved through size and whitespace rather than heavy weights. Avoid using weights above 600 for body text to maintain a light, airy feel.\n\n## Layout & Spacing\nThe layout follows a **Fixed Grid** philosophy on desktop (12 columns) with a generous `section-gap` to prevent visual fatigue.\n\n- **Editorial Asymmetry:** Occasionally break the grid by offsetting images or text blocks to create a high-fashion, non-linear browsing experience.\n- **Mobile Behavior:** Content reflows to a single column. Use horizontal carousels for product cards to maintain a compact vertical footprint while allowing \"endless\" browsing.\n- **Margins:** Desktop margins are set at a minimum of 80px to push content toward the center, creating a \"boutique\" focal point. Mobile margins are a strict 20px.\n\n## Elevation & Depth\nResight uses **Tonal Layering** and **Subtle Blurs** rather than traditional shadows.\n\n- **Surface Tiers:** Depth is communicated by placing White (`#FFFFFF`) cards on the Soft Warm Off-White (`#F7F5EF`) background. This provides a clean, \"layered paper\" look.\n- **Glassmorphism:** The global header uses a high-density backdrop blur (20px) with a 90% opacity White fill. This maintains context of the imagery beneath while ensuring navigation legibility.\n- **Interactive Depth:** Only the primary \"Enquiry\" cards and active product cards receive an `Ambient Shadow`—a very large, low-opacity (5%) Teal-tinted shadow—on hover to simulate a gentle lift.\n- **Borders:** Use 1px solid lines in `Warm Champagne Gold` or `Light Warm Gray` for structural dividers, keeping them razor-thin to maintain a premium feel.\n\n## Shapes\nThe shape language is **Structured and Softened**. We use \"Soft\" roundedness (4px - 12px) to ensure the UI feels modern and approachable, but never \"bubbly\" or \"childish.\"\n\n- **Primary Buttons:** Subtle 4px radius to maintain a professional, sharp edge.\n- **Product Cards & Images:** 8px radius (`rounded-lg`) to gently frame photography.\n- **Badges:** Pill-shaped (fully rounded) but small in scale to act as distinct \"stamps\" of quality.\n\n## Components\nConsistent component styling reinforces the \"Fashion Eyewear\" narrative.\n\n- **Primary Buttons:** Filled `Deep Teal` with `White` Sora caps text. No icons unless it’s the \"WhatsApp\" action. High-padding (16px 32px) for a luxurious feel.\n- **Secondary Buttons:** Ghost style with a 1px `Deep Teal` border. Use for less critical actions like \"View Specifications.\"\n- **Product Cards:** Minimalist. Large image at the top, `label-sm` for the brand name in Gold, and `body-md` for the frame model. No \"Buy Now\" buttons; instead, a \"View Details\" text link or full-card click.\n- **Input Fields:** Bottom-border only or very light gray outlines. Labels should use the `label-sm` style. Focus states transition the border to `Deep Teal`.\n- **Mobile Sticky CTA:** A fixed bar at the bottom of the viewport containing two primary actions: \"Book Appointment\" (Primary Teal) and \"WhatsApp Enquiry\" (Rich Teal with icon).\n- **Chips/Badges:** Small, uppercase text in `eyebrow` style. Used for \"New Arrival,\" \"Titanium,\" or \"Handmade.\"",
+  "colorVariant": "FIDELITY",
+  "overridePrimaryColor": "#063f4d",
+  "overrideSecondaryColor": "#0b5965",
+  "overrideTertiaryColor": "#c8a66a",
+  "overrideNeutralColor": "#f7f5ef",
+  "spacingScale": 2,
+  "typography": {
+    "body-lg": {
+      "fontFamily": "Manrope",
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "lineHeight": "1.6"
+    },
+    "body-md": {
+      "fontFamily": "Manrope",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "1.6"
+    },
+    "button": {
+      "fontFamily": "Sora",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "lineHeight": "1",
+      "letterSpacing": "0.05em"
+    },
+    "display-hero": {
+      "fontFamily": "Sora",
+      "fontSize": "72px",
+      "fontWeight": "600",
+      "lineHeight": "1.1",
+      "letterSpacing": "-0.02em"
+    },
+    "eyebrow": {
+      "fontFamily": "Sora",
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "lineHeight": "1.5",
+      "letterSpacing": "0.15em"
+    },
+    "headline-lg": {
+      "fontFamily": "Sora",
+      "fontSize": "48px",
+      "fontWeight": "500",
+      "lineHeight": "1.2"
+    },
+    "headline-lg-mobile": {
+      "fontFamily": "Sora",
+      "fontSize": "32px",
+      "fontWeight": "500",
+      "lineHeight": "1.2"
+    },
+    "headline-md": {
+      "fontFamily": "Sora",
+      "fontSize": "32px",
+      "fontWeight": "500",
+      "lineHeight": "1.3"
+    },
+    "label-sm": {
+      "fontFamily": "Manrope",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "lineHeight": "1.4",
+      "letterSpacing": "0.02em"
+    }
+  },
+  "spacing": {
+    "container-max": "1280px",
+    "gutter": "24px",
+    "section-gap-desktop": "120px",
+    "section-gap-mobile": "64px",
+    "stack-lg": "32px",
+    "stack-md": "16px",
+    "stack-sm": "8px"
+  },
+  "headlineFontFamily": "Sora",
+  "bodyFontFamily": "Manrope",
+  "labelFontFamily": "Manrope"
+}

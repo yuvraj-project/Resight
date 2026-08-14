@@ -1,0 +1,106 @@
+<%- include('partials/head', { title: 'Shop - Resight Eyecare & Eyewear', currentPage: 'shop' }) %>
+
+<body class="bg-surface text-on-surface font-body-md antialiased pb-safe-cta md:pb-0 flex flex-col min-h-screen" style="min-height: max(884px, 100dvh);">
+
+<%- include('partials/header', { currentPage: 'shop' }) %>
+
+<!-- Main Content -->
+<main class="flex-grow pt-[100px] md:pt-[120px] pb-section-gap-mobile md:pb-section-gap-desktop px-5 md:px-0">
+    <!-- Hero Section -->
+    <section class="max-w-container-max mx-auto px-0 md:px-20 text-center mb-10 md:mb-24 mt-4 md:mt-12">
+        <h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2 md:mb-4">Explore Our Eyewear</h1>
+        <p class="font-body-md md:font-body-lg text-body-md md:text-body-lg text-on-surface-variant max-w-2xl mx-auto">Find a frame that feels like you. Curated collections of premium eyeglasses, sunglasses, and more designed for comfort and style.</p>
+    </section>
+
+    <div class="max-w-container-max mx-auto px-0 md:px-20">
+        <!-- Filter Bar -->
+        <div class="flex overflow-x-auto md:flex-wrap items-center md:justify-center gap-3 md:gap-4 mb-8 md:mb-12 border-b border-outline-variant/30 pb-4 md:pb-6 no-scrollbar -mx-5 px-5 md:mx-0 md:px-0">
+            <button data-filter-type="all" class="whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full bg-primary text-surface-white hover:opacity-90 transition-opacity">All Frames</button>
+            <button data-filter-type="category" data-filter-value="eyeglasses" class="whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-surface-white">Eyeglasses</button>
+            <button data-filter-type="category" data-filter-value="sunglasses" class="whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-surface-white">Sunglasses</button>
+            <button data-filter-type="category" data-filter-value="contact-lenses" class="whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-surface-white">Contact Lenses</button>
+            <button data-filter-type="category" data-filter-value="accessories" class="whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-surface-white">Accessories</button>
+            <button data-filter-type="gender" data-filter-value="men" class="whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-surface-white">Men</button>
+            <button data-filter-type="gender" data-filter-value="women" class="whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-surface-white">Women</button>
+            <button data-filter-type="gender" data-filter-value="kids" class="whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-surface-white">Kids</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8 lg:gap-12" id="product-grid">
+            <% products.forEach((product, i) => { %>
+                <article data-category="<%= product.category %>" data-gender="<%= product.gender %>" class="group bg-surface-white p-3 md:p-6 rounded hover:shadow-[0_20px_40px_-15px_rgba(0,40,50,0.05)] transition-shadow duration-300 flex flex-col h-full <%= i % 3 === 1 ? 'lg:-mt-8' : '' %> <%= i % 2 === 1 ? 'mt-8 md:mt-0 lg:mt-0' : '' %>">
+                    <a href="/product/<%= product.id %>" class="flex flex-col h-full">
+                        <div class="relative w-full aspect-[4/5] md:h-80 md:aspect-auto mb-3 md:mb-6 bg-surface-container-low rounded overflow-hidden flex items-center justify-center">
+                            <img class="object-cover w-full h-full mix-blend-multiply transition-transform duration-500 group-hover:scale-105" alt="<%= product.name %>" src="<%= product.images[0] %>"/>
+                            <% if (product.badge) { %>
+                                <span class="absolute top-2 left-2 md:top-4 md:left-4 bg-surface-white/90 backdrop-blur px-2 py-1 md:px-3 font-eyebrow text-eyebrow text-primary uppercase rounded shadow-sm tracking-widest"><%= product.badge %></span>
+                            <% } %>
+                        </div>
+                        <div class="mt-auto">
+                            <h3 class="font-label-sm text-label-sm text-gold-glint mb-1 tracking-widest uppercase">RESIGHT</h3>
+                            <div class="flex justify-between items-baseline mb-2 md:mb-4">
+                                <h2 class="font-body-md text-body-md text-primary"><%= product.name %></h2>
+                            </div>
+                            <span class="inline-flex items-center font-label-sm md:font-button text-label-sm md:text-button text-secondary md:text-primary group-hover:text-primary md:group-hover:text-gold-glint transition-colors uppercase tracking-widest border-b border-secondary md:border-primary group-hover:border-primary md:group-hover:border-gold-glint pb-0.5 md:pb-1 mt-1 md:mt-0">
+                                View Details
+                                <span class="material-symbols-outlined ml-2 text-sm hidden md:inline" data-icon="arrow_forward">arrow_forward</span>
+                            </span>
+                        </div>
+                    </a>
+                </article>
+            <% }); %>
+        </div>
+    </div>
+</main>
+
+<%- include('partials/mobile-sticky-cta', { whatsappMessage: 'Hi, I would like to explore some eyewear frames.' }) %>
+<%- include('partials/footer') %>
+<%- include('partials/bottom-nav', { currentPage: 'shop' }) %>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const filterButtons = document.querySelectorAll('[data-filter-type]');
+    const items = document.querySelectorAll('#product-grid article');
+    
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const type = btn.getAttribute('data-filter-type');
+            const val = btn.getAttribute('data-filter-value');
+            
+            filterButtons.forEach(b => {
+                b.className = "whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary transition-colors bg-surface-white";
+            });
+            btn.className = "whitespace-nowrap font-label-sm text-label-sm px-6 py-2 rounded-full bg-primary text-surface-white hover:opacity-90 transition-opacity";
+
+            items.forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                const cardGender = card.getAttribute('data-gender');
+                
+                if (type === 'all') {
+                    card.style.display = 'flex';
+                } else if (type === 'category') {
+                    card.style.display = (cardCat === val) ? 'flex' : 'none';
+                } else if (type === 'gender') {
+                    card.style.display = (cardGender === val || cardGender === 'unisex') ? 'flex' : 'none';
+                }
+            });
+        });
+    });
+
+    // Check URL parameters (e.g., ?category=sunglasses)
+    const urlParams = new URLSearchParams(window.location.search);
+    const categoryParam = urlParams.get('category');
+    const genderParam = urlParams.get('gender');
+
+    if (categoryParam) {
+        const targetBtn = document.querySelector(`[data-filter-type="category"][data-filter-value="${categoryParam}"]`);
+        if (targetBtn) targetBtn.click();
+    } else if (genderParam) {
+        const targetBtn = document.querySelector(`[data-filter-type="gender"][data-filter-value="${genderParam}"]`);
+        if (targetBtn) targetBtn.click();
+    }
+});
+</script>
+
+</body>
+</html>

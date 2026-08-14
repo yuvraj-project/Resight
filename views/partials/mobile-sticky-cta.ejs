@@ -1,0 +1,131 @@
+<!-- Floating User-Dismissible WhatsApp Button (Mobile Only) -->
+<div id="whatsapp-floating-container" class="md:hidden fixed bottom-[96px] right-4 z-50 flex items-center transition-all duration-500 ease-out">
+    <div class="relative">
+        <!-- Close/Dismiss Control -->
+        <button id="dismiss-whatsapp-btn" type="button" aria-label="Dismiss WhatsApp" class="absolute -top-1.5 -right-1.5 w-5 h-5 bg-surface-dark/90 text-white rounded-full text-[13px] font-bold leading-none flex items-center justify-center shadow-md z-50 hover:bg-black transition-colors">
+            &times;
+        </button>
+        <!-- WhatsApp Icon Button -->
+        <a id="floating-whatsapp-btn"
+           href="https://wa.me/91<%= typeof whatsappNumber !== 'undefined' && whatsappNumber ? whatsappNumber : '7070781424' %>?text=<%= encodeURIComponent(typeof whatsappMessage !== 'undefined' && whatsappMessage ? whatsappMessage : 'Hi, I have an enquiry about Resight') %>"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Contact us on WhatsApp"
+           class="w-12 h-12 bg-[#25D366] text-white rounded-full shadow-xl flex items-center justify-center hover:scale-105 active:scale-95 transition-transform duration-200">
+            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+            </svg>
+        </a>
+    </div>
+</div>
+
+<!-- Mobile Bottom-Sheet Style Book Free Check-Up Popup CTA (Mobile Only) -->
+<div id="mobile-checkup-bottomsheet" class="md:hidden fixed bottom-[60px] left-0 right-0 w-full z-40 transition-all duration-500 ease-out transform translate-y-full opacity-0 pointer-events-none">
+    <div class="mx-3 mb-2 bg-surface-white border border-outline-variant/30 shadow-[0_-8px_30px_rgba(0,0,0,0.15)] rounded-2xl p-4 sm:p-5 relative backdrop-blur-md">
+        <!-- Top Pill & Collapse Header -->
+        <div class="flex justify-between items-center mb-2">
+            <span class="font-eyebrow text-[10px] text-gold-glint uppercase tracking-widest font-bold">Complimentary Care</span>
+            <!-- Downward Arrow Collapse Button -->
+            <button id="collapse-checkup-sheet" type="button" aria-label="Collapse Popup" class="text-primary hover:bg-surface-container/60 rounded-full p-1 transition-colors flex items-center justify-center">
+                <span class="material-symbols-outlined text-2xl leading-none">expand_more</span>
+            </button>
+        </div>
+
+        <!-- Main Body -->
+        <div class="pr-2 mb-3">
+            <h3 class="font-headline-sm text-base text-primary font-bold mb-1 leading-tight">Book Your Free Eye Check-Up</h3>
+            <p class="font-body-sm text-xs text-on-surface-variant leading-relaxed">Experience precision vision assessment & expert optometrist care at our boutique store.</p>
+        </div>
+
+        <!-- Action Button -->
+        <a href="/book" class="block w-full bg-primary text-white font-button text-xs uppercase tracking-widest py-3 px-4 rounded-xl text-center shadow-md hover:bg-primary-container transition-colors active:scale-98">
+            Book Free Check-Up
+        </a>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const waContainer = document.getElementById('whatsapp-floating-container');
+    const waDismissBtn = document.getElementById('dismiss-whatsapp-btn');
+    
+    const sheet = document.getElementById('mobile-checkup-bottomsheet');
+    const collapseBtn = document.getElementById('collapse-checkup-sheet');
+
+    // 1. WhatsApp Dismissal Session Logic
+    if (sessionStorage.getItem('resight_whatsapp_dismissed') === 'true') {
+        if (waContainer) waContainer.classList.add('hidden');
+    } else if (waDismissBtn && waContainer) {
+        waDismissBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            waContainer.classList.add('opacity-0', 'scale-75', 'pointer-events-none');
+            setTimeout(() => {
+                waContainer.classList.add('hidden');
+            }, 300);
+            sessionStorage.setItem('resight_whatsapp_dismissed', 'true');
+        });
+    }
+
+    // 2. Bottom Sheet Popup Logic
+    if (!sheet) return;
+
+    if (sessionStorage.getItem('resight_checkup_dismissed') === 'true') {
+        return;
+    }
+
+    let isExpanded = false;
+
+    const expandSheet = () => {
+        if (isExpanded || sessionStorage.getItem('resight_checkup_dismissed') === 'true') return;
+        isExpanded = true;
+        
+        sheet.classList.remove('translate-y-full', 'opacity-0', 'pointer-events-none');
+        sheet.classList.add('translate-y-0', 'opacity-100', 'pointer-events-auto');
+
+        // Adjust WhatsApp position upward so it does not overlap the bottom sheet
+        if (waContainer && !sessionStorage.getItem('resight_whatsapp_dismissed')) {
+            waContainer.classList.remove('bottom-[96px]');
+            waContainer.classList.add('bottom-[280px]');
+        }
+    };
+
+    const collapseSheet = () => {
+        if (!isExpanded) return;
+        isExpanded = false;
+
+        sheet.classList.add('translate-y-full', 'opacity-0', 'pointer-events-none');
+        sheet.classList.remove('translate-y-0', 'opacity-100', 'pointer-events-auto');
+        
+        // Restore WhatsApp position downward
+        if (waContainer) {
+            waContainer.classList.remove('bottom-[280px]');
+            waContainer.classList.add('bottom-[96px]');
+        }
+
+        sessionStorage.setItem('resight_checkup_dismissed', 'true');
+    };
+
+        sessionStorage.setItem('resight_checkup_dismissed', 'true');
+    };
+
+    // Trigger expansion after 3s or scroll > 120px
+    const timer = setTimeout(expandSheet, 3000);
+
+    const onScroll = () => {
+        if (window.scrollY > 120) {
+            expandSheet();
+            window.removeEventListener('scroll', onScroll);
+        }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    if (collapseBtn) {
+        collapseBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            clearTimeout(timer);
+            collapseSheet();
+        });
+    }
+});
+</script>

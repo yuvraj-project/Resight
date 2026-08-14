@@ -1,0 +1,216 @@
+<%- include('partials/head', { title: 'Resight Eyecare & Eyewear | Premium Vision', currentPage: 'home' }) %>
+
+<body class="bg-background text-on-background antialiased font-body-md overflow-x-hidden selection:bg-gold-glint selection:text-primary pb-24 md:pb-0">
+
+<%- include('partials/header', { currentPage: 'home' }) %>
+
+<!-- Main Content Canvas -->
+<main class="pt-[60px] md:pt-[88px] pb-section-gap-mobile md:pb-section-gap-desktop">
+    <!-- Hero Section: Mobile Layout (Hidden on Desktop) -->
+    <section class="md:hidden relative w-full bg-surface-white overflow-hidden border-b border-luxury">
+        <!-- Hero Image (Top - Frame & Face Unobstructed) -->
+        <div class="w-full h-[40vh] relative overflow-hidden bg-surface-container-low">
+            <img class="w-full h-full object-cover object-[center_20%]" data-alt="High-fashion lifestyle portrait of a sophisticated individual wearing elegant, modern optical frames." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJIlJF9ScPXECKnRqAJDiPFkVd3jJq2fNvTfl6HzQa9Zsh4ANHUa2J7oyDdQUGvC0C2wbDnsYDPDuYIkUtGLJZRJubeLyDth687iuq4nT-9pim1PP2yfsXRIQ77mnKdz5LRxf5c66fsAD9osPeesCq4yEMBxaS-1FwYwWrhlsRJcVP_5Ieui4w1keWcqVZydoWRMf0xH28T-wT2LXqqtwI7gWu6WGuzs7YgqYC2TgeVGS1S43BhRL9Bg"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-surface-white via-transparent to-transparent opacity-60"></div>
+        </div>
+        <!-- Hero Text Content (Cleanly Separated Bottom Container) -->
+        <div class="px-6 py-8 flex flex-col justify-center bg-surface-white">
+            <span class="font-eyebrow text-eyebrow text-gold-glint uppercase tracking-[0.15em] mb-3 block">Premium Eyewear Boutique</span>
+            <h1 class="font-headline-lg-mobile text-[32px] text-primary mb-3 leading-tight font-bold">
+                Reframe Your <br/> <span class="italic font-light text-primary-container">Vision</span>
+            </h1>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                Discover a curated collection of high-fashion frames and experience precision eye care designed to elevate your everyday look.
+            </p>
+            <div class="flex flex-col gap-3">
+                <a class="bg-primary-container text-white font-button text-button uppercase tracking-widest px-8 py-3.5 w-full text-center hover:opacity-90 transition-opacity min-h-[44px] rounded-DEFAULT" href="/shop">
+                    Explore Eyewear
+                </a>
+                <a class="border border-primary-container text-primary-container font-button text-button uppercase tracking-widest px-8 py-3.5 w-full text-center hover:bg-surface-container transition-colors min-h-[44px] rounded-DEFAULT" href="/book">
+                    Book Eye Check-Up
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section: Desktop Layout (Hidden on Mobile) -->
+    <section class="hidden md:flex min-h-[85vh] w-full flex-col md:flex-row relative bg-surface-white">
+        <!-- Text Content -->
+        <div class="w-full md:w-[45%] flex flex-col justify-center px-6 md:pl-[80px] md:pr-12 py-16 md:py-0 z-10 order-2 md:order-1">
+            <span class="font-eyebrow text-eyebrow text-gold-glint uppercase tracking-[0.15em] mb-6 block">Premium Eyewear Boutique</span>
+            <h1 class="font-display-hero text-headline-lg-mobile md:text-display-hero text-primary mb-6 leading-tight">
+                Reframe Your <br/> <span class="italic font-light text-primary-container">Vision</span>
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mb-10 leading-relaxed">
+                Discover a curated collection of high-fashion frames and experience precision eye care designed to elevate your everyday look.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a class="bg-primary-container text-white font-button text-button uppercase tracking-widest px-8 py-4 rounded-DEFAULT text-center hover:opacity-90 transition-opacity" href="/shop">
+                    Explore Eyewear
+                </a>
+                <a class="border border-primary-container text-primary-container font-button text-button uppercase tracking-widest px-8 py-4 rounded-DEFAULT text-center hover:bg-surface-container transition-colors" href="/book">
+                    Book Eye Check-Up
+                </a>
+            </div>
+        </div>
+        <!-- Image Content -->
+        <div class="w-full md:w-[55%] h-[50vh] md:h-auto relative order-1 md:order-2">
+            <div class="absolute inset-0 bg-cover bg-center" data-alt="High fashion editorial shot of an elegant model wearing premium gold wire-frame glasses, looking thoughtfully towards the camera. Soft, diffused studio lighting with a warm off-white background, highlighting the luxurious details of the eyewear. Modern luxury aesthetic, highly detailed." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBaD5kMbLuhW2udXnpL2FOgzeXPHCI-gbUB_U4jQKc2h6y7uPAOfE6pVjFKWpjR0I5suzk6cCKo2YJa2GxLyS-YJ1LewM4axQvTUcJVkR-IN_j1jvNYAsBP514DEOhOXi9ZT3AdRQJPh73-MDBJeEX4nTU1irBcdJaO2cPA68rAnKj9zcBoGWsFd1NJHk9hSO30ZscRWs1633Xzi5bsdyHyzLdICIK3Iq-HACceG_txsJcccEo_16yDlg')"></div>
+            <!-- Subtle gradient overlay for blending -->
+            <div class="absolute inset-0 bg-gradient-to-r from-surface-white via-surface-white/20 to-transparent w-1/4"></div>
+        </div>
+    </section>
+
+    <!-- Benefits / Highlight Bar (Continuous Marquee) -->
+    <section class="border-y border-luxury bg-surface py-5 overflow-hidden w-full select-none" aria-label="Benefits Highlight">
+        <div class="relative w-full overflow-hidden">
+            <div class="animate-marquee flex items-center shrink-0">
+                <!-- First Sequence -->
+                <div class="flex items-center gap-8 md:gap-16 pr-8 md:pr-16 shrink-0 whitespace-nowrap">
+                    <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+                        <span class="material-symbols-outlined text-gold-glint shrink-0">medical_services</span>
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider whitespace-nowrap">Free Eye Check-Up by Doctor</span>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-gold-glint/60 shrink-0"></div>
+                    <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+                        <span class="material-symbols-outlined text-gold-glint shrink-0">verified</span>
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider whitespace-nowrap">6+ Years of Experience</span>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-gold-glint/60 shrink-0"></div>
+                    <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+                        <span class="material-symbols-outlined text-gold-glint shrink-0">eyeglasses</span>
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider whitespace-nowrap">Eyeglasses, Sunglasses & More</span>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-gold-glint/60 shrink-0"></div>
+                    <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+                        <span class="material-symbols-outlined text-gold-glint shrink-0">group</span>
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider whitespace-nowrap">For Men, Women & Kids</span>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-gold-glint/60 shrink-0"></div>
+                </div>
+                <!-- Duplicated Sequence (Identical Width, Spacing, Padding) -->
+                <div class="flex items-center gap-8 md:gap-16 pr-8 md:pr-16 shrink-0 whitespace-nowrap" aria-hidden="true">
+                    <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+                        <span class="material-symbols-outlined text-gold-glint shrink-0">medical_services</span>
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider whitespace-nowrap">Free Eye Check-Up by Doctor</span>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-gold-glint/60 shrink-0"></div>
+                    <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+                        <span class="material-symbols-outlined text-gold-glint shrink-0">verified</span>
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider whitespace-nowrap">6+ Years of Experience</span>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-gold-glint/60 shrink-0"></div>
+                    <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+                        <span class="material-symbols-outlined text-gold-glint shrink-0">eyeglasses</span>
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider whitespace-nowrap">Eyeglasses, Sunglasses & More</span>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-gold-glint/60 shrink-0"></div>
+                    <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">
+                        <span class="material-symbols-outlined text-gold-glint shrink-0">group</span>
+                        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider whitespace-nowrap">For Men, Women & Kids</span>
+                    </div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-gold-glint/60 shrink-0"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop by Collection (Responsive: Desktop Grid, Mobile Carousel) -->
+    <section class="mt-section-gap-mobile md:mt-section-gap-desktop boutique-padding" id="shop">
+        <div class="flex justify-between items-end mb-8 md:mb-12 px-5 md:px-0">
+            <div>
+                <span class="font-eyebrow text-eyebrow text-gold-glint uppercase tracking-[0.15em] mb-3 block">Curated Selection</span>
+                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Shop by Collection</h2>
+            </div>
+            <a class="hidden md:flex items-center gap-2 font-button text-button uppercase text-primary hover:opacity-70 transition-opacity" href="/shop">
+                View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </a>
+        </div>
+        
+        <div class="flex overflow-x-auto gap-4 md:grid md:grid-cols-2 lg:grid-cols-4 hide-scrollbar snap-x pb-4 px-5 md:px-0">
+            <!-- Eyeglasses -->
+            <a href="/shop?category=eyeglasses" class="min-w-[280px] md:min-w-0 snap-center group relative h-[50vh] md:h-[60vh] bg-surface-container-highest overflow-hidden rounded-DEFAULT hover-lift flex flex-col justify-end p-6 md:p-8">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Eyeglasses" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBp-9xdJ1z6atx4MHpeEkI7jplrvVrAWYEvY5DElNnuNRvxqS1hMCtMm79l1_yMjhWsZi3hDnVa9tbU05AQL5fmjI2-LX2sPudrC_u4NQGV3o69br-hrVe4K3wVzQiV5ygozB99XOBsLIyx1OOjhm5-nNbNziXk-ITtB-Vv6rTNN71xDJgddI2YvtmPR76FhomEGXXYPsELkJG7UOGm71DEWcFEcVM5ugEcTrBWkFUCyNy8oRYzjKvTkw')"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-dark/80 via-ink-dark/20 to-transparent"></div>
+                <div class="relative z-10 text-white">
+                    <h3 class="font-headline-md text-headline-md mb-2">Eyeglasses</h3>
+                    <p class="font-body-md text-body-md text-white/80 mb-4 max-w-sm hidden md:block">Precision frames for daily clarity and effortless style.</p>
+                    <span class="inline-flex items-center gap-2 font-button text-button uppercase tracking-widest border-b border-gold-glint pb-1 text-gold-glint group-hover:text-white group-hover:border-white transition-colors">
+                        Explore <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    </span>
+                </div>
+            </a>
+            
+            <!-- Sunglasses -->
+            <a href="/shop?category=sunglasses" class="min-w-[280px] md:min-w-0 snap-center group relative h-[50vh] md:h-[60vh] bg-surface-container-highest overflow-hidden rounded-DEFAULT hover-lift flex flex-col justify-end p-6 md:p-8 md:mt-16">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Sunglasses" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCDWGjKwU5NoRNqphs1yuGgmqcLjBb-6BwXsKRiVsRnLtRz1HgQDebdv5RMM9ssy_NeB47iK9dTZbEj44ikQoCLbbrfYMRbynAGw39UQsbIVmf6grZuBglHsv_MRmb-G3-IkNOACu4aJZb2_sDsRXEszTptjV960SjKkXghDamLVIkNoFFqSU6zpmKdCIzApL3CIGFkKikBNNEG2sYJ21JjnlH7iGv0iiWwRHakuQ6g44Dv1R-iiwsLqg')"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-dark/80 via-ink-dark/20 to-transparent"></div>
+                <div class="relative z-10 text-white">
+                    <h3 class="font-headline-md text-headline-md mb-2">Sunglasses</h3>
+                    <p class="font-body-md text-body-md text-white/80 mb-4 max-w-sm hidden md:block">Statement pieces designed for ultimate UV protection and bold looks.</p>
+                    <span class="inline-flex items-center gap-2 font-button text-button uppercase tracking-widest border-b border-gold-glint pb-1 text-gold-glint group-hover:text-white group-hover:border-white transition-colors">
+                        Explore <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    </span>
+                </div>
+            </a>
+            
+            <!-- Contact Lenses -->
+            <a href="/shop?category=contact-lenses" class="min-w-[280px] md:min-w-0 snap-center group relative h-[50vh] md:h-[60vh] bg-surface-container-highest overflow-hidden rounded-DEFAULT hover-lift flex flex-col justify-end p-6 md:p-8">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Contact Lenses" style="background-image: url('https://images.unsplash.com/photo-1574258495973-f010dfbb5371?q=80&w=2070&auto=format&fit=crop')"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-dark/80 via-ink-dark/20 to-transparent"></div>
+                <div class="relative z-10 text-white">
+                    <h3 class="font-headline-md text-headline-md mb-2">Contact Lenses</h3>
+                    <p class="font-body-md text-body-md text-white/80 mb-4 max-w-sm hidden md:block">Clear, comfortable vision without the frames.</p>
+                    <span class="inline-flex items-center gap-2 font-button text-button uppercase tracking-widest border-b border-gold-glint pb-1 text-gold-glint group-hover:text-white group-hover:border-white transition-colors">
+                        Explore <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Accessories -->
+            <a href="/shop?category=accessories" class="min-w-[280px] md:min-w-0 snap-center group relative h-[50vh] md:h-[60vh] bg-surface-container-highest overflow-hidden rounded-DEFAULT hover-lift flex flex-col justify-end p-6 md:p-8 md:mt-16">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Accessories" style="background-image: url('https://images.unsplash.com/photo-1582142407894-ec85a1260a46?q=80&w=2070&auto=format&fit=crop')"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-ink-dark/80 via-ink-dark/20 to-transparent"></div>
+                <div class="relative z-10 text-white">
+                    <h3 class="font-headline-md text-headline-md mb-2">Accessories</h3>
+                    <p class="font-body-md text-body-md text-white/80 mb-4 max-w-sm hidden md:block">Premium cases, chains, and cleaning kits.</p>
+                    <span class="inline-flex items-center gap-2 font-button text-button uppercase tracking-widest border-b border-gold-glint pb-1 text-gold-glint group-hover:text-white group-hover:border-white transition-colors">
+                        Explore <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                    </span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Large Editorial Feature -->
+    <section class="mt-section-gap-mobile md:mt-section-gap-desktop py-12 md:py-24 bg-surface-white relative overflow-hidden">
+        <!-- Abstract graphic element -->
+        <div class="absolute -right-64 -top-64 w-[800px] h-[800px] rounded-full border border-luxury opacity-20 hidden md:block"></div>
+        <div class="max-w-container-max mx-auto px-6 md:px-16 flex flex-col md:flex-row items-center gap-8 md:gap-16 relative z-10">
+            <div class="w-full md:w-1/2">
+                <h2 class="font-display-hero text-[40px] md:text-display-hero text-primary leading-[1.1] mb-6 md:mb-8 font-bold">
+                    Made to be <br/> <span class="text-gold-glint italic font-light">noticed.</span>
+                </h2>
+                <p class="font-body-lg text-body-md md:text-body-lg text-on-surface-variant max-w-md mb-8 md:mb-10 leading-relaxed">
+                    Our frames are more than vision correction; they are architectural structures for the face. Hand-selected to value craftsmanship and distinctive geometry over mass production.
+                </p>
+                <a class="inline-block border border-primary text-primary font-button text-button uppercase tracking-widest px-8 py-4 rounded-DEFAULT hover:bg-primary hover:text-white transition-all" href="/about">
+                    Read Our Story
+                </a>
+            </div>
+            <!-- Image hidden on mobile, visible on desktop -->
+            <div class="w-full md:w-1/2 hidden md:block">
+                <div class="aspect-[4/5] relative">
+                    <div class="absolute inset-0 bg-cover bg-center rounded-DEFAULT shadow-2xl" data-alt="Artistic still life of three premium eyewear frames stacked asymmetrically on a raw stone plinth. Strong directional lighting creating dramatic shadows. Minimalist, high-end gallery aesthetic in neutral tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAxKBL55p8N4QGgYyPgoL70EzFWiPBF3tA9zr6nbewEJGQFUsoqUiB4CNissC9bYqV2E2cX4I-bv1FhqIuI4L0UmJn6azAQL9yKpxTuJQVq_JD7OTQFPMdyLo9Q417OpvEgFDCXrKN96Pa3UPzn4DuWy4GJXwTPyR2Z5_eLhtTdMye_iwj8Dslq3URM_Kr76hHcUY3t9plG3JXlwATeRPF1_vfXp-DNrtSJjmXMNtIRXZcF9vU32wrnCQ')"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<%- include('partials/mobile-sticky-cta', { whatsappMessage: 'Hi, I would like to book a free eye check-up.' }) %>
+<%- include('partials/footer') %>
+<%- include('partials/bottom-nav', { currentPage: 'home' }) %>
+
+</body>
+</html>

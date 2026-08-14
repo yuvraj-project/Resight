@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Resight Eyecare &amp; Eyewear</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&amp;family=Sora:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error-container": "#ffdad6",
+                      "secondary-fixed": "#adedfb",
+                      "on-tertiary-container": "#bf9e63",
+                      "outline-variant": "#c0c8cb",
+                      "primary-fixed": "#baeafc",
+                      "on-error": "#ffffff",
+                      "surface-container-highest": "#e4e2dd",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed-dim": "#9fcedf",
+                      "on-primary-fixed-variant": "#1b4d5b",
+                      "inverse-surface": "#30312d",
+                      "surface-white": "#FFFFFF",
+                      "primary": "#002832",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed-dim": "#e5c183",
+                      "background": "#fbf9f3",
+                      "surface-dim": "#dcdad4",
+                      "error": "#ba1a1a",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#5b4310",
+                      "on-secondary-fixed": "#001f25",
+                      "surface": "#fbf9f3",
+                      "surface-container-high": "#eae8e2",
+                      "inverse-primary": "#9fcedf",
+                      "secondary-container": "#aaeaf8",
+                      "gold-glint": "#D4BB8D",
+                      "tertiary-container": "#4c3503",
+                      "on-secondary-fixed-variant": "#004e5a",
+                      "outline": "#71787b",
+                      "secondary": "#226773",
+                      "on-surface-variant": "#41484b",
+                      "on-secondary": "#ffffff",
+                      "inverse-on-surface": "#f3f1eb",
+                      "on-background": "#1b1c18",
+                      "tertiary-fixed": "#ffdea7",
+                      "surface-bright": "#fbf9f3",
+                      "on-primary-container": "#7caabb",
+                      "on-error-container": "#93000a",
+                      "ink-dark": "#031F26",
+                      "tertiary": "#312100",
+                      "surface-variant": "#e4e2dd",
+                      "on-primary-fixed": "#001f27",
+                      "surface-container": "#f0eee8",
+                      "surface-container-low": "#f5f3ed",
+                      "on-surface": "#1b1c18",
+                      "primary-container": "#063f4d",
+                      "on-secondary-container": "#276b77",
+                      "secondary-fixed-dim": "#91d1de",
+                      "surface-tint": "#366574",
+                      "on-tertiary-fixed": "#271900"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "stack-lg": "32px",
+                      "section-gap-mobile": "64px",
+                      "stack-sm": "8px",
+                      "container-max": "1280px",
+                      "section-gap-desktop": "120px",
+                      "stack-md": "16px"
+              },
+              "fontFamily": {
+                      "body-md": ["Manrope"],
+                      "headline-lg-mobile": ["Sora"],
+                      "body-lg": ["Manrope"],
+                      "headline-lg": ["Sora"],
+                      "label-sm": ["Manrope"],
+                      "display-hero": ["Sora"],
+                      "eyebrow": ["Sora"],
+                      "button": ["Sora"],
+                      "headline-md": ["Sora"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                      "label-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                      "display-hero": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                      "eyebrow": ["12px", {"lineHeight": "1.5", "letterSpacing": "0.15em", "fontWeight": "700"}],
+                      "button": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Ambient Shadow for cards */
+        .ambient-hover:hover {
+            box-shadow: 0 20px 40px -10px rgba(0, 40, 50, 0.05);
+            transform: translateY(-2px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- TopNavBar (Web Only) -->
+<nav class="hidden md:flex justify-between items-center w-full px-8 py-4 max-w-container-max mx-auto bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/30">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Resight</div>
+<div class="flex items-center gap-8">
+<a class="font-button text-button uppercase tracking-widest text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 hover:opacity-80 transition-opacity" href="#">Home</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors hover:opacity-80" href="#">Shop</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors hover:opacity-80" href="#">Eye Check-Up</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors hover:opacity-80" href="#">About</a>
+<a class="font-button text-button uppercase tracking-widest text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors hover:opacity-80" href="#">Visit Us</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80">search</span>
+<button class="bg-primary text-white font-button text-button px-6 py-4 uppercase tracking-widest hover:opacity-90 transition-opacity">Book Free Eye Check-Up</button>
+</div>
+</nav>
+<!-- Mobile Header -->
+<header class="md:hidden flex justify-between items-center px-5 py-4 bg-surface/90 backdrop-blur-md fixed top-0 w-full z-40 border-b border-outline-variant/20">
+<img alt="Resight Logo" class="h-8" src="https://lh3.googleusercontent.com/aida/AP1WRLsh9b0RwwvnsdP6MUZBnQfM-tow1m5N0HVYtGzLV74DRYAr16SQvK2ojY4mgy1Qevue1wftTKeYw5_kDQWbsKCajXIlz2ANc9yhCVXgPCaKd1aCeU2Ei_p4LJ2zuti-9PtQ7YogtAubX-KjfxY9WrpMLczFvzq1wSxMxVt2KoZvW0xSLt3xLHdJHGavuS777ATlzT8a6xn50_GqH61wj_o4aqGm-alD2LNhnLMtyUn7VA7lK-Itfzu52PM1"/>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary p-2">search</span>
+</div>
+</header>
+<main class="pt-[60px] md:pt-[100px]">
+<!-- Hero Section -->
+<section class="relative w-full h-[85vh] md:h-[90vh] bg-surface-container-low overflow-hidden">
+<div class="absolute inset-0 w-full h-full">
+<img class="w-full h-full object-cover object-center" data-alt="High-fashion lifestyle portrait of a sophisticated individual wearing elegant, modern optical frames. They are positioned off-center in a bright, airy gallery space with soft, diffused natural lighting. The overall color palette is warm whites and soft off-whites, creating a premium, luxurious atmosphere. High contrast between the dark frames and the pale background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJIlJF9ScPXECKnRqAJDiPFkVd3jJq2fNvTfl6HzQa9Zsh4ANHUa2J7oyDdQUGvC0C2wbDnsYDPDuYIkUtGLJZRJubeLyDth687iuq4nT-9pim1PP2yfsXRIQ77mnKdz5LRxf5c66fsAD9osPeesCq4yEMBxaS-1FwYwWrhlsRJcVP_5Ieui4w1keWcqVZydoWRMf0xH28T-wT2LXqqtwI7gWu6WGuzs7YgqYC2TgeVGS1S43BhRL9Bg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 via-surface/20 to-transparent md:bg-gradient-to-r md:from-surface/90 md:to-transparent"></div>
+</div>
+<div class="relative z-10 flex flex-col justify-end md:justify-center h-full px-5 md:px-20 pb-20 md:pb-0 max-w-container-max mx-auto">
+<div class="max-w-xl">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-hero md:text-display-hero text-primary mb-4 md:mb-6 leading-tight">Reframe Your Vision</h1>
+<p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant mb-8 max-w-md">Discover curated eyewear that blends precise optometry with high-end fashion design. Your signature look awaits.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-white font-button text-button uppercase tracking-widest px-8 py-4 w-full sm:w-auto text-center hover:opacity-90 transition-opacity min-h-[44px]">Shop Collection</button>
+<button class="bg-transparent border border-primary text-primary font-button text-button uppercase tracking-widest px-8 py-4 w-full sm:w-auto text-center hover:bg-primary/5 transition-colors min-h-[44px]">Book Eye Exam</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories / Collections -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface px-5 md:px-20 max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-8 md:mb-12">
+<div>
+<span class="font-eyebrow text-eyebrow text-gold-glint block mb-2">CURATED SELECTION</span>
+<h2 class="font-headline-md text-headline-md text-primary">Collections</h2>
+</div>
+<a class="hidden md:flex items-center gap-2 font-button text-button uppercase text-primary hover:opacity-70 transition-opacity" href="#">
+                    View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Mobile Horizontal Scroll -->
+<div class="flex overflow-x-auto gap-4 md:grid md:grid-cols-4 hide-scrollbar snap-x pb-4">
+<!-- Category Card -->
+<div class="min-w-[280px] md:min-w-0 snap-center group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist product photography of premium designer eyeglasses resting on a textured warm white stone pedestal. Soft, directional studio lighting highlighting the sleek metallic details and translucent acetate frame. Very clean, high-key editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAwrrCelQ5icKA7P6SmH9UzbAWX7AJ2YUNudaZrwtKY7A5pkLEHe-iM4WXgwoK34mt9fIGT6kpnTjomQFMv6_ewKyGSsF8FFOXHImkKehkVbAdw5K_-7hH6ReZkLahMDCeNrk7_jpebq4So7pnK3QigZYeRbT5hrBrilc_bUlnNxfAzFAWcLvITcPRi0Mj0zln3CMPIYthJwBdkXA3fPldJiRMobV58Os0VTvSpycPE5gxG82xWD8cQg"/>
+</div>
+<h3 class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Eyeglasses</h3>
+</div>
+<div class="min-w-[280px] md:min-w-0 snap-center group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Editorial shot of luxury sunglasses with dark lenses on a pale champagne-colored background. Dramatic shadows and bright highlights emphasizing the bold, thick acetate frames. Premium boutique presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT2yiyHMUlPJbFKY9EjENQVqbFIKYfTHGiS5cyM94AVuEiNEF2gtKQ9MZtHnOi00YwwX69MwytnSJZrwpptnx-zjzQn8Mv8Z0Sm-oWd-fFnLGaiEFRqX1PAgvnVaI3UPmX8FR1YN8p48oYq09_cIl7O_HClGrvYxT8S2tFQYE5E8thNFB9ZbfxtIvti1gGZgC39VyCeNQyTagJyIqdXcpZdbz6t0GUuaU0ABZsXtujlWkmHCgryb8mWA"/>
+</div>
+<h3 class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Sunglasses</h3>
+</div>
+<div class="min-w-[280px] md:min-w-0 snap-center group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a stylish male model's profile wearing sophisticated, architectural wire-frame optical glasses. Neutral soft lighting, shallow depth of field focusing on the eyewear. Warm gray background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYSBAe-Nd5mnjpBf0aZN8iVBAQUS9Wpbj7izoxP0Pouf0XdHa0j439THbGkzTyGCgXXUR0bxt3pngsI97EHURwFt1dr9d9aQ4RAOGnvaGU2GwMEX15YQZ0JF-T77QNXPbUcwvIaJu-hVw-q28kTIGCqhZ_ATJsUonLcs0uL9MW0YqVp2ZaagMBtCy6jjgqSGnC6eOIDkFG26rdGnm1SLz_eZGaPJR58FKsoey1HK9zBePzuRpo-WKcBg"/>
+</div>
+<h3 class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Men</h3>
+</div>
+<div class="min-w-[280px] md:min-w-0 snap-center group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden bg-surface-container mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Elegant female model wearing oversized, glamorous fashion eyewear. Soft, flattering beauty lighting. She is looking slightly away from the camera. The setting is minimal with a soft beige background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5bNJTdsD3t9lK7C9M0a7g0QRr0D_CFSGmFYEUK1YBhX0b1iNHZOHIsYTVZBUdfV4l3TnLh_UcM6HvqAcuTY9HljDtexIPulaGmdI-cZe4DCuL31Ofh_Ip9y0qsrNyaEor8iSBvBG0rBwIwwwh6meKtvb6rzKYKhN_T9VGssSoVg_gLGUNA3VU24x7t0Dgj0aIjCto_VixbvXwAa7emO1d84IZCwz0fFT8CveqzzRkMejJuphPZtKjpA"/>
+</div>
+<h3 class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Women</h3>
+</div>
+</div>
+</section>
+<!-- New Arrivals (Bento Grid on Desktop, 2-col on Mobile) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-low px-5 md:px-20">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-12">
+<span class="font-eyebrow text-eyebrow text-gold-glint block mb-2">JUST IN</span>
+<h2 class="font-headline-md text-headline-md text-primary">New Arrivals</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
+<!-- Product 1 (Featured, spans 2 cols on desktop) -->
+<div class="col-span-2 md:col-span-2 bg-surface-white p-4 md:p-8 ambient-hover group flex flex-col md:flex-row gap-6 items-center">
+<div class="w-full md:w-1/2 aspect-square md:aspect-auto md:h-full bg-surface-container overflow-hidden relative">
+<div class="absolute top-4 left-4 z-10 bg-surface/90 backdrop-blur px-3 py-1 font-eyebrow text-eyebrow text-primary">HANDMADE</div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Exquisite macro photography of a tortoiseshell acetate eyeglasses frame resting on a pristine white marble surface. Razor-sharp focus on the hinge detailing. Warm, inviting lighting enhancing the rich brown and amber tones of the frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyAAjDk5ZDPlgiEUa6SBTgnhFiDWZVBCxfw0zz5S_yZ_xuZ44l-7GNu6ZjFXKIB-ShWyPbPJtkIwZHXATBODRYmM9j8TEMR10p7-64CgHTsXtGEjr54fPbavFEwBWmDfNl7Bzz8mm_0MK5hdCoUckdjqVo__B9xMQS85oqte38rFxpvKy_eyZjaGxOkqZdr0WwgulRiVm7Perraf7LPDHM6MscNrqTKMfFY4APA7wNa1qRustPOmTWDg"/>
+</div>
+<div class="w-full md:w-1/2 flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-gold-glint block mb-1">AURA PARIS</span>
+<h3 class="font-body-lg text-body-lg text-primary mb-4">The Architect Frame</h3>
+<a class="font-button text-button uppercase text-primary border-b border-primary w-fit pb-1 hover:text-secondary hover:border-secondary transition-colors inline-block min-h-[44px] flex items-center" href="#">View Details</a>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="col-span-1 bg-surface-white p-4 ambient-hover group flex flex-col h-full">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sleek titanium round eyeglasses floating against a soft warm gray background. Minimalist styling, bright even lighting highlighting the lightweight nature of the frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlqp6FNFK8GC6Ybfdoq47R_rxEoCdd6lXPmWl2qgZCRgNI9ioF4bEfoKeHSuQwfaAihI1hsX7SLcMPSLofqZtaso5u_Nw8biKQyy-5S9vH58FnEHhfrvzWuKrnG8yF6Dp8hNQkxky6sHFslDk1Qj-FHeeacMDbhByXHb5W2YsAmoV01xr38RaRyrobF2IteNDzwX8iC6fb93obmtbvSpj2ep0GBNLpYd0KJN2xzQZ2QqSu1c0x9yJ2HQ"/>
+</div>
+<div class="flex-grow">
+<span class="font-label-sm text-label-sm text-gold-glint block mb-1">KINETIC</span>
+<h3 class="font-body-md text-body-md text-primary mb-3">Titanium Round</h3>
+</div>
+<a class="font-label-sm text-label-sm text-outline hover:text-primary transition-colors min-h-[44px] flex items-center" href="#">Explore</a>
+</div>
+<!-- Product 3 -->
+<div class="col-span-1 bg-surface-white p-4 ambient-hover group flex flex-col h-full">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden mb-4 relative">
+<div class="absolute top-2 left-2 z-10 bg-surface/90 backdrop-blur px-2 py-0.5 font-eyebrow text-eyebrow text-primary text-[10px]">TITANIUM</div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Angular transparent acetate sunglasses with warm tinted lenses displayed on a textured plaster plinth. Bright, sunny editorial lighting casting sharp, distinct shadows. Modern and edgy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM4iUiWfGY-2ubY5Sx3e9MThL4CWxr4pk7TgXYrq3YlbTkOOXJEMAJzMsQ399LSvDZxDwjqtHlO9eFhxT0rUPoHUBJnh-w7YMmIFi17kisrRIA_I6sJE0b9apkB12z5dbBkiYWtAbLobDZKahqdy8KWJs379qHsRdKfk2UicRSiOPP6x4v58Y6NmNYLYNxD7YM2Wx1U8T88rzY18Pj1P7ZNAigAyURAob6H6y4x3BKMcLYziTcvcEAnw"/>
+</div>
+<div class="flex-grow">
+<span class="font-label-sm text-label-sm text-gold-glint block mb-1">SOLARIS</span>
+<h3 class="font-body-md text-body-md text-primary mb-3">Clear Angular Sun</h3>
+</div>
+<a class="font-label-sm text-label-sm text-outline hover:text-primary transition-colors min-h-[44px] flex items-center" href="#">Explore</a>
+</div>
+<!-- Product 4 (Mobile only visible if scrolled, desktop fills grid) -->
+<div class="col-span-2 md:col-span-1 bg-surface-white p-4 ambient-hover group flex flex-col h-full hidden md:flex">
+<div class="w-full aspect-[4/3] bg-surface-container overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Classic black thick-framed optical glasses positioned elegantly on an open hardcover art book. Soft diffused light coming from a window, creating a serene, intellectual atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgj-XVOe0mcHlDhdD2omkKgRRu_LLeXDLg-FkxxiM4KC3124tsYsgNbxufXzQDska-vnzr9pTfDGUtwbWHiBXAIsqQjtYUWgy-zuEHYVisJoHzweZQCOCXueaEiKTSAUz8q9Jc4zaO6Mrh5FBl6qJ4riif7F-yGYjAWZ-mlIhSpk7CW6njeh-Cvo-PAiQpO2KkuVDYl0XL7yFwz2fRQogia68Nybdv5PguOfdTUV1bH-juOl_iYSlIig"/>
+</div>
+<div class="flex-grow">
+<span class="font-label-sm text-label-sm text-gold-glint block mb-1">VINTAGE EDIT</span>
+<h3 class="font-body-md text-body-md text-primary mb-3">Classic Bold</h3>
+</div>
+<a class="font-label-sm text-label-sm text-outline hover:text-primary transition-colors min-h-[44px] flex items-center" href="#">Explore</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-surface dark:bg-surface-dim shadow-2xl border-t border-outline-variant/20 z-50 md:hidden">
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold active:bg-surface-container min-h-[44px] min-w-[44px] p-2" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container min-h-[44px] min-w-[44px] p-2" href="#">
+<span class="material-symbols-outlined mb-1">reorder</span>
+<span class="font-label-sm text-label-sm">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container min-h-[44px] min-w-[44px] p-2" href="#">
+<span class="material-symbols-outlined mb-1">calendar_today</span>
+<span class="font-label-sm text-label-sm">Book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container min-h-[44px] min-w-[44px] p-2" href="#">
+<span class="material-symbols-outlined mb-1">location_on</span>
+<span class="font-label-sm text-label-sm">Visit</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:bg-surface-container min-h-[44px] min-w-[44px] p-2" href="#">
+<span class="material-symbols-outlined mb-1">chat</span>
+<span class="font-label-sm text-label-sm">Chat</span>
+</a>
+</nav>
+<!-- Mobile Sticky CTA (above BottomNavBar) -->
+<div class="fixed bottom-[72px] left-0 w-full px-4 py-3 bg-surface-white/95 backdrop-blur-sm border-t border-surface-variant md:hidden z-40 flex gap-3 shadow-lg">
+<button class="flex-1 bg-surface-container text-primary font-button text-button uppercase flex items-center justify-center gap-2 py-3 rounded-sm min-h-[44px]">
+<span class="material-symbols-outlined text-lg">chat</span> WhatsApp
+        </button>
+<button class="flex-[2] bg-primary text-white font-button text-button uppercase py-3 rounded-sm min-h-[44px]">
+            Book Free Check-Up
+        </button>
+</div>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container flex flex-col md:flex-row justify-between items-start px-5 md:px-20 py-16 gap-stack-lg pb-32 md:pb-16">
+<div>
+<div class="font-headline-md text-headline-md text-gold-glint mb-6">Resight</div>
+<p class="font-body-md text-body-md text-on-primary/70 max-w-xs mb-8">Premium optometry and curated eyewear for the modern visionary.</p>
+<p class="font-body-md text-body-md opacity-50 text-sm">© 2024 Resight Eyecare &amp; Eyewear. All rights reserved.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 md:gap-16">
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm text-gold-glint uppercase tracking-widest mb-2">Explore</h4>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-white hover:text-gold-glint transition-colors min-h-[44px] flex items-center" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-white hover:text-gold-glint transition-colors min-h-[44px] flex items-center" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm text-gold-glint uppercase tracking-widest mb-2">Support</h4>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-white hover:text-gold-glint transition-colors min-h-[44px] flex items-center" href="#">Shipping &amp; Returns</a>
+<a class="font-body-md text-body-md text-on-primary/70 hover:text-white hover:text-gold-glint transition-colors min-h-[44px] flex items-center" href="#">FAQ</a>
+</div>
+</div>
+</footer>
+</body></html>

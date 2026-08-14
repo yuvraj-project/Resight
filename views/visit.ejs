@@ -1,0 +1,133 @@
+<%- include('partials/head', { title: 'Visit Us - Store Location & Contact | Resight' , currentPage: 'visit' }) %>
+
+  <body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col pt-16 md:pt-24 pb-20 md:pb-0">
+    <%- include('partials/header', { currentPage: 'visit' }) %>
+
+      <!-- Main Content -->
+      <main class="flex-grow max-w-container-max mx-auto w-full px-5 md:px-20 pt-10 md:pt-20">
+        <!-- Hero Section -->
+        <section class="mb-section-gap-mobile md:mb-section-gap-desktop text-center md:text-left">
+          <h1
+            class="font-headline-lg-mobile text-headline-lg-mobile md:font-display-hero md:text-display-hero text-primary mb-stack-md">
+            Visit Resight</h1>
+          <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl md:mx-0">Come try your next frame in
+            person. Experience our curated selection of luxury eyewear in a sophisticated boutique environment.</p>
+        </section>
+
+        <!-- Two Column Layout -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-gap-mobile md:mb-section-gap-desktop">
+          <!-- Left Column: Map -->
+          <div
+            class="md:col-span-7 h-[400px] md:h-[600px] bg-surface-white rounded-xl overflow-hidden shadow-sm relative">
+            <iframe
+              src="https://maps.google.com/maps?q=Rajeet+Sadan+Mohammadpur+K-128+Rama+Krishna+Puram+New+Delhi+110066&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" class="w-full h-full">
+            </iframe>
+          </div>
+          <!-- Right Column: Info & Form -->
+          <div class="md:col-span-5 flex flex-col gap-stack-lg pt-8 md:pt-0">
+            <!-- Store Info Card -->
+            <div
+              class="bg-surface-white/70 backdrop-blur-md p-8 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-xl transition-shadow duration-300">
+              <h2 class="font-headline-md text-headline-md text-primary mb-stack-md">New Delhi Store</h2>
+              <div class="flex flex-col gap-stack-md">
+                <div class="flex items-start gap-4">
+                  <span class="material-symbols-outlined text-gold-glint mt-1">location_on</span>
+                  <div>
+                    <h3 class="font-eyebrow text-eyebrow uppercase text-outline mb-1">Address</h3>
+                    <p class="font-body-md text-body-md text-primary">Rajeet Sadan, Mohammadpur,
+                      K-128,<br />Mohammadpur, Rama Krishna Puram,<br />New Delhi, Delhi 110066</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <span class="material-symbols-outlined text-gold-glint mt-1">schedule</span>
+                  <div>
+                    <h3 class="font-eyebrow text-eyebrow uppercase text-outline mb-1">Hours</h3>
+                    <p class="font-body-md text-body-md text-primary">Monday - Sunday<br />10:00 AM – 9:00 PM (All Days)
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <span class="material-symbols-outlined text-gold-glint mt-1">call</span>
+                  <div>
+                    <h3 class="font-eyebrow text-eyebrow uppercase text-outline mb-1">Phone</h3>
+                    <p class="font-body-md text-body-md text-primary"><a href="tel:<%= shopPhone %>"
+                        class="hover:text-gold-glint transition-colors">
+                        <%= shopPhone.replace('+91', '+91 ' ) %>
+                      </a></p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col sm:flex-row gap-4 mt-stack-lg">
+                <a href="https://maps.app.goo.gl/7t93FCq3cnBrA6i56" target="_blank" rel="noopener noreferrer"
+                  class="flex-1 bg-primary text-on-primary font-button text-button px-6 py-4 rounded hover:opacity-90 transition-opacity flex justify-center items-center gap-2">
+                  Get Directions
+                </a>
+                <a href="https://wa.me/91<%= whatsappNumber %>?text=Hi%2C%20I%20have%20an%20enquiry%20about%20Resight"
+                  target="_blank"
+                  class="flex-1 border border-primary text-primary font-button text-button px-6 py-4 rounded hover:bg-primary/5 transition-colors flex justify-center items-center gap-2">
+                  <span class="material-symbols-outlined text-[18px]">chat</span>
+                  WhatsApp Us
+                </a>
+              </div>
+            </div>
+            <!-- Contact Form -->
+            <div
+              class="bg-surface-white p-8 rounded-xl border border-outline-variant/20 shadow-sm hover:shadow-xl transition-shadow duration-300">
+              <h2 class="font-headline-md text-headline-md text-primary mb-stack-md text-[24px]">Send an Enquiry</h2>
+              <form id="enquiry-form" class="flex flex-col gap-6">
+                <!-- Field 1: Full Name -->
+                <div class="flex flex-col gap-1.5">
+                  <label for="name" class="font-eyebrow text-eyebrow text-outline uppercase tracking-wider text-xs font-semibold">Full Name</label>
+                  <input type="text" id="name" name="name" required placeholder="Enter your name"
+                    class="w-full bg-transparent border-0 border-b-2 border-outline-variant/40 py-2.5 px-0 text-body-md text-primary placeholder:text-outline-variant/70 focus:border-[#063F4D] focus:outline-none focus:ring-0 transition-colors" />
+                </div>
+
+                <!-- Field 2: Phone Number -->
+                <div class="flex flex-col gap-1.5">
+                  <label for="phone" class="font-eyebrow text-eyebrow text-outline uppercase tracking-wider text-xs font-semibold">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number"
+                    class="w-full bg-transparent border-0 border-b-2 border-outline-variant/40 py-2.5 px-0 text-body-md text-primary placeholder:text-outline-variant/70 focus:border-[#063F4D] focus:outline-none focus:ring-0 transition-colors" />
+                </div>
+
+                <!-- Field 3: Email Address -->
+                <div class="flex flex-col gap-1.5">
+                  <label for="email" class="font-eyebrow text-eyebrow text-outline uppercase tracking-wider text-xs font-semibold">Email Address</label>
+                  <input type="email" id="email" name="email" required placeholder="Enter your email address"
+                    class="w-full bg-transparent border-0 border-b-2 border-outline-variant/40 py-2.5 px-0 text-body-md text-primary placeholder:text-outline-variant/70 focus:border-[#063F4D] focus:outline-none focus:ring-0 transition-colors" />
+                </div>
+
+                <!-- Field 4: Enquiry / Message -->
+                <div class="flex flex-col gap-1.5">
+                  <label for="message" class="font-eyebrow text-eyebrow text-outline uppercase tracking-wider text-xs font-semibold">How can we help?</label>
+                  <textarea id="message" name="message" rows="4" required placeholder="Tell us what you're looking for..."
+                    class="w-full bg-transparent border-0 border-b-2 border-outline-variant/40 py-2.5 px-0 text-body-md text-primary placeholder:text-outline-variant/70 focus:border-[#063F4D] focus:outline-none focus:ring-0 transition-colors resize-none"></textarea>
+                </div>
+
+                <button type="submit"
+                  class="w-full bg-primary text-surface-white font-button text-button uppercase tracking-widest py-4 px-8 rounded mt-4 hover:opacity-90 transition-opacity">
+                  Send Message
+                </button>
+              </form>
+              <div id="enquiry-success"
+                class="hidden mt-6 p-4 bg-secondary/10 border border-secondary text-secondary rounded-lg flex items-center gap-3">
+                <span class="material-symbols-outlined">check_circle</span>
+                <p class="font-body-md font-bold">Your message has been sent!</p>
+              </div>
+              <div id="enquiry-error"
+                class="hidden mt-6 p-4 bg-error/10 border border-error text-error rounded-lg flex items-center gap-3">
+                <span class="material-symbols-outlined">error</span>
+                <p class="font-body-md font-bold error-msg">Something went wrong.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <%- include('partials/mobile-sticky-cta', { whatsappMessage: 'Hi, I need help finding the store.' }) %>
+        <%- include('partials/footer') %>
+          <%- include('partials/bottom-nav', { currentPage: 'visit' }) %>
+  </body>
+
+  </html>

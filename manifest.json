@@ -1,0 +1,124 @@
+{
+  "project": {
+    "id": "13391357715456605011",
+    "title": "Adaptive Modular Interface Design",
+    "deviceType": "DESKTOP",
+    "colorMode": "LIGHT",
+    "font": "SORA",
+    "roundness": "ROUND_FOUR"
+  },
+  "screens": [
+    {
+      "id": "3cab5f8763ec43c5bda7c429f3709edd",
+      "title": "Shop - Eyeglasses & Sunglasses (Desktop)",
+      "width": "2560",
+      "height": "2642",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "ef2ad7f676274d3eab9a11155dcf54ce",
+      "title": "Resight Logo",
+      "width": "1024",
+      "height": "1024",
+      "hasScreenshot": true,
+      "hasCode": false
+    },
+    {
+      "id": "cef199f0341c4a77a2c81acbcf0aef7e",
+      "title": "Resight Eyecare & Eyewear - Home (Mobile)",
+      "width": "780",
+      "height": "6514",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "247eca9a2f184d0dae0cd884e9536ff6",
+      "title": "About Us - Our Story (Mobile)",
+      "width": "820",
+      "height": "5228",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "f4a74f6ae4a54e45b3339855c23bef5d",
+      "title": "Shop - Eyeglasses & Sunglasses (Mobile)",
+      "width": "780",
+      "height": "2332",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "a2edf7c6af8b4bc2ad5b3a3c87702557",
+      "title": "About Us - Our Story (Desktop)",
+      "width": "2560",
+      "height": "4392",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "18241517310004578409",
+      "title": "Google Stitch — Master Prompt for Resight Eyecare & Eyewear Final.md",
+      "width": "780",
+      "height": "1768",
+      "hasScreenshot": false,
+      "hasCode": true
+    },
+    {
+      "id": "45a173840d494cbf90e185f451d2bb66",
+      "title": "Product Detail - Resight Arc (Desktop)",
+      "width": "2560",
+      "height": "4346",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "1e8adcbc8cd64ea3814c7382488b1a1f",
+      "title": "Free Eye Check-Up - Book Appointment (Desktop)",
+      "width": "2560",
+      "height": "2350",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "5f64062c4ab74b73b9a1562e9fd61a5c",
+      "title": "Product Detail - Resight Arc (Mobile)",
+      "width": "780",
+      "height": "4298",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "110724ebfab14018bca992d4a79b4e86",
+      "title": "Free Eye Check-Up - Book Appointment (Mobile)",
+      "width": "780",
+      "height": "7140",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "9e10fce31d114ed5b838f54f77f93702",
+      "title": "Visit Us - Store Location & Contact (Mobile)",
+      "width": "780",
+      "height": "2908",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "08b87b88de18402b8e869fa0f05d9147",
+      "title": "Visit Us - Store Location & Contact (Desktop)",
+      "width": "2560",
+      "height": "3520",
+      "hasScreenshot": true,
+      "hasCode": true
+    },
+    {
+      "id": "5029689ee5094d07a52070a2312ad610",
+      "title": "Resight Eyecare & Eyewear - Home (Desktop)",
+      "width": "2560",
+      "height": "6984",
+      "hasScreenshot": true,
+      "hasCode": true
+    }
+  ]
+}
